@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "useit": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/main.js", "mcp"],
+      "alwaysLoad": true
+    }
+  }
+}

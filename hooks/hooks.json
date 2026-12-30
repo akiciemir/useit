@@ -1,0 +1,56 @@
+{
+  "description": "Points to matching skills on each task and holds back the first edit until one was looked up. Warns when a web or MCP result gives the agent orders",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/dist/main.js", "hook"],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Edit|Write|NotebookEdit|Bash|PowerShell|Skill|Agent|Task|mcp__.*useit_(search|load|status))$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/dist/main.js", "hook"],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(WebFetch|WebSearch|mcp__(?!(plugin_useit_)?useit__).*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/dist/main.js", "hook"],
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "^(WebFetch|WebSearch|mcp__(?!(plugin_useit_)?useit__).*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/dist/main.js", "hook"],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

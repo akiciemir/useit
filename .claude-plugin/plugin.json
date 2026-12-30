@@ -1,0 +1,9 @@
+{
+  "name": "useit",
+  "version": "0.1.0",
+  "description": "Makes coding agents look up and use the right skill or agent before they edit files",
+  "author": { "name": "akiciemir", "url": "https://github.com/akiciemir" },
+  "homepage": "https://github.com/akiciemir/useit",
+  "repository": "https://github.com/akiciemir/useit",
+  "license": "GPL-3.0-only"
+}

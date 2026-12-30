@@ -1,0 +1,12 @@
+{
+  "name": "useit",
+  "description": "useit: a searchable catalog of skills and agents for coding agents",
+  "owner": { "name": "akiciemir", "url": "https://github.com/akiciemir" },
+  "plugins": [
+    {
+      "name": "useit",
+      "source": "./",
+      "description": "Makes coding agents look up and use the right skill or agent before they edit files"
+    }
+  ]
+}

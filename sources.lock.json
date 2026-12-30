@@ -1,0 +1,3712 @@
+{
+ "checked": "2026-12-25",
+ "sources": {
+  "sickn33/agentic-awesome-skills": "45678770bf069ea32d8d3bbed34496e2ce6f1c74",
+  "wshobson/agents": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "Yeachan-Heo/oh-my-claudecode": "6c8b573ac5ce7a338b16363cd9d90245138b3f27"
+ },
+ "skills_sh": {
+  "2dmurali/review-loop-skill": {
+   "commit": "0980fb7430997f7c8b26c694c9ff797ce7602378",
+   "installs": {
+    "review-loop": 120057
+   }
+  },
+  "addyosmani/agent-skills": {
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+   "installs": {
+    "api-and-interface-design": 97774,
+    "browser-testing-with-devtools": 90529,
+    "ci-cd-and-automation": 90073,
+    "code-review-and-quality": 112658,
+    "code-simplification": 97566,
+    "constraint-driven-development": 64728,
+    "context-engineering": 94581,
+    "debugging-and-error-recovery": 96339,
+    "deprecation-and-migration": 88550,
+    "documentation-and-adrs": 97696,
+    "doubt-driven-development": 88755,
+    "frontend-ui-engineering": 103985,
+    "git-workflow-and-versioning": 92042,
+    "idea-refine": 90730,
+    "incremental-implementation": 94364,
+    "interview-me": 90153,
+    "observability-and-instrumentation": 87032,
+    "performance-optimization": 100355,
+    "planning-and-task-breakdown": 97600,
+    "security-and-hardening": 109395,
+    "shipping-and-launch": 89948,
+    "source-driven-development": 90167,
+    "spec-driven-development": 99201,
+    "test-driven-development": 94757,
+    "using-agent-skills": 90249
+   }
+  },
+  "addyosmani/web-quality-skills": {
+   "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+   "installs": {
+    "accessibility": 84993,
+    "seo": 65308
+   }
+  },
+  "agentix-cloud/skills": {
+   "commit": "9c768f4677a2907b36edce0e27073020ed9acf98",
+   "installs": {
+    "agentix-ceo": 93593
+   }
+  },
+  "alchaincyf/huashu-design": {
+   "commit": "a2a4e94041c445cf87ff3d1d316c40c10178c305",
+   "installs": {
+    "huashu-design": 58033
+   }
+  },
+  "amplitude/mcp-marketplace": {
+   "commit": "9d1ff43595c485c5c8f06a64fcdb540d2749a96d",
+   "installs": {
+    "add-analytics-instrumentation": 85448,
+    "diff-intake": 85366,
+    "discover-analytics-patterns": 85360,
+    "discover-event-surfaces": 85330,
+    "instrument-events": 85283,
+    "taxonomy": 85199
+   }
+  },
+  "anthropics/claude-code": {
+   "commit": "9ec81ab821ef357344c499f9bdaa9d5b55e0950d",
+   "installs": {
+    "frontend-design": 63898
+   }
+  },
+  "anthropics/skills": {
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+   "installs": {
+    "algorithmic-art": 110186,
+    "brand-guidelines": 133779,
+    "canvas-design": 160568,
+    "claude-api": 92761,
+    "doc-coauthoring": 117455,
+    "docx": 245233,
+    "frontend-design": 1296786,
+    "internal-comms": 98260,
+    "mcp-builder": 162737,
+    "pdf": 257820,
+    "pptx": 285338,
+    "skill-creator": 473752,
+    "slack-gif-creator": 92459,
+    "template-skill": 85694,
+    "theme-factory": 118764,
+    "web-artifacts-builder": 135212,
+    "webapp-testing": 242717,
+    "xlsx": 224529
+   }
+  },
+  "arvindrk/extract-design-system": {
+   "commit": "1873741ba8dea755e35e6e15134f7918cd58e036",
+   "installs": {
+    "extract-design-system": 133699
+   }
+  },
+  "better-auth/skills": {
+   "commit": "20c9e88a5c007461a703f1c213572b073196113e",
+   "installs": {
+    "better-auth-best-practices": 138782,
+    "better-auth-security-best-practices": 56462
+   }
+  },
+  "binance/binance-skills-hub": {
+   "commit": "3e13cce63e11233006ebc6f2bbaa3a24fb5a62e3",
+   "installs": {
+    "binance-agentic-wallet": 57877
+   }
+  },
+  "browser-act/skills": {
+   "commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+   "installs": {
+    "browser-act": 108779,
+    "browser-act-skill-forge": 85295
+   }
+  },
+  "browser-use/browser-use": {
+   "commit": "9eee74e3a830a59669f2e5a0cb1212a02389196d",
+   "installs": {
+    "browser-use": 102010
+   }
+  },
+  "clerk/skills": {
+   "commit": "2daa3320d35ce7093159b0abbd7bef37fd2da871",
+   "installs": {
+    "clerk-backend-api": 60334,
+    "clerk-custom-ui": 61645,
+    "clerk-nextjs-patterns": 59402,
+    "clerk-orgs": 57575,
+    "clerk-setup": 63320,
+    "clerk-webhooks": 59278
+   }
+  },
+  "cloudflare/security-audit-skill": {
+   "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+   "installs": {
+    "security-audit": 159817
+   }
+  },
+  "cloudflare/skills": {
+   "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+   "installs": {
+    "agents-sdk": 161622,
+    "basin": 72763,
+    "cf-cli": 65628,
+    "cloudflare": 199224,
+    "cloudflare-email-service": 155967,
+    "cloudflare-one": 147624,
+    "cloudflare-one-migrations": 142507,
+    "durable-objects": 166632,
+    "gateway-workers": 60244,
+    "k2": 72854,
+    "nextjs-on-cloudflare": 95912,
+    "sandbox-migrate-to-next": 120292,
+    "sandbox-next": 120419,
+    "sandbox-stable": 121344,
+    "turnstile-spin": 146652,
+    "web-perf": 167039,
+    "workers-best-practices": 186439,
+    "workers-profiling": 65175,
+    "wrangler": 188944
+   }
+  },
+  "convex/agent-skills": {
+   "commit": "d06f2e4ec07e4db6369b23977b979fcbc16eba62",
+   "installs": {
+    "convex": 130228,
+    "convex-advisor": 57767,
+    "convex-agent": 57719,
+    "convex-auth": 58104,
+    "convex-authz": 58072,
+    "convex-backup": 57669,
+    "convex-billing": 57624,
+    "convex-cost": 57703,
+    "convex-create-component": 152818,
+    "convex-crons": 57822,
+    "convex-deploy-guard": 57885,
+    "convex-design": 57922,
+    "convex-docs": 57975,
+    "convex-domains": 57631,
+    "convex-env": 57903,
+    "convex-expert": 58127,
+    "convex-explain-app": 57663,
+    "convex-insights": 57696,
+    "convex-launch-readiness": 57686,
+    "convex-migrate": 58035,
+    "convex-migrate-rehearse": 57689,
+    "convex-monitor": 57629,
+    "convex-optimize": 57887,
+    "convex-quickstart": 144286,
+    "convex-reviewer": 58034,
+    "convex-seed": 57620,
+    "convex-self-heal": 57582,
+    "convex-sentinel": 57528,
+    "convex-suggest": 57588,
+    "convex-test": 57817,
+    "convex-verify": 57675
+   }
+  },
+  "coreyhaines31/marketingskills": {
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+   "installs": {
+    "ab-testing": 112224,
+    "ad-creative": 176196,
+    "ads": 120816,
+    "ai-seo": 198479,
+    "analytics": 121726,
+    "analytics-tracking": 57826,
+    "aso": 109289,
+    "attribution": 71510,
+    "churn-prevention": 154244,
+    "co-marketing": 112906,
+    "cold-email": 165312,
+    "community-marketing": 123383,
+    "competitor-profiling": 131319,
+    "competitors": 113182,
+    "content-strategy": 210461,
+    "copy-editing": 191511,
+    "copywriting": 299637,
+    "cro": 135904,
+    "customer-research": 153221,
+    "directory-submissions": 118717,
+    "emails": 114341,
+    "free-tools": 106861,
+    "image": 121979,
+    "influencer-marketing": 71801,
+    "launch": 114708,
+    "launch-strategy": 56049,
+    "lead-magnets": 147630,
+    "marketing-council": 78932,
+    "marketing-ideas": 183157,
+    "marketing-loops": 80843,
+    "marketing-plan": 104921,
+    "marketing-psychology": 208825,
+    "offers": 96626,
+    "onboarding": 107833,
+    "page-cro": 57477,
+    "paywalls": 103967,
+    "popups": 103254,
+    "pricing": 120073,
+    "pricing-strategy": 61169,
+    "product-marketing": 125899,
+    "product-marketing-context": 61198,
+    "programmatic-seo": 187738,
+    "prospecting": 101351,
+    "public-relations": 88004,
+    "referrals": 105959,
+    "revops": 146429,
+    "sales-enablement": 154943,
+    "schema": 118061,
+    "seo-audit": 295443,
+    "signup": 104981,
+    "site-architecture": 160122,
+    "sms": 96804,
+    "social": 130727,
+    "social-content": 67017,
+    "video": 122753
+   }
+  },
+  "currents-dev/playwright-best-practices-skill": {
+   "commit": "0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+   "installs": {
+    "playwright-best-practices": 125100
+   }
+  },
+  "dietrichgebert/ponytail": {
+   "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+   "installs": {
+    "ponytail": 182628,
+    "ponytail-audit": 85117,
+    "ponytail-debt": 80466,
+    "ponytail-gain": 77800,
+    "ponytail-help": 80206,
+    "ponytail-review": 101270
+   }
+  },
+  "emilkowalski/skills": {
+   "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+   "installs": {
+    "animate": 318753,
+    "animate-expo": 260456,
+    "animation-performance": 171598,
+    "animation-vocabulary": 371259,
+    "apple-design": 401227,
+    "ask-emil": 76062,
+    "ask-sonner": 261174,
+    "break-ui": 198381,
+    "choreograph": 108740,
+    "emil-design-eng": 562225,
+    "find-animation-opportunities": 342055,
+    "gestures": 97103,
+    "improve-animations": 363734,
+    "learn-taste": 86394,
+    "mobile-native": 218113,
+    "pick-ui-library": 313114,
+    "prototype": 300737,
+    "remove-animations": 118932,
+    "review-animations": 403501,
+    "write-swift": 237729
+   }
+  },
+  "expo/skills": {
+   "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+   "installs": {
+    "building-native-ui": 58102,
+    "expo-dev-client": 85099,
+    "expo-module": 57984
+   }
+  },
+  "firebase/agent-skills": {
+   "commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+   "installs": {
+    "developing-genkit-dart": 62197,
+    "developing-genkit-js": 62497,
+    "extension-to-functions-codebase": 82730,
+    "firebase-ai-logic-basics": 162281,
+    "firebase-app-hosting-basics": 196260,
+    "firebase-auth-basics": 202296,
+    "firebase-basics": 203387,
+    "firebase-crashlytics": 158331,
+    "firebase-data-connect": 195222,
+    "firebase-firestore": 162960,
+    "firebase-hosting-basics": 197190,
+    "firebase-remote-config-basics": 147760,
+    "firebase-security-rules-auditor": 166491,
+    "xcode-project-setup": 157182
+   }
+  },
+  "firecrawl/cli": {
+   "commit": "b48d9e732b1aa091081e725ec23643c1ff92c84a",
+   "installs": {
+    "firecrawl": 106588,
+    "firecrawl-agent": 83079,
+    "firecrawl-crawl": 82509,
+    "firecrawl-download": 81518,
+    "firecrawl-interact": 66805,
+    "firecrawl-map": 82000,
+    "firecrawl-scrape": 85628,
+    "firecrawl-search": 86603
+   }
+  },
+  "firecrawl/skills": {
+   "commit": "23342ebb7fd28a3b51148733875da66dab093c15",
+   "installs": {
+    "firecrawl-build-interact": 64336,
+    "firecrawl-build-onboarding": 64379,
+    "firecrawl-build-scrape": 64743,
+    "firecrawl-build-search": 64653
+   }
+  },
+  "genkit-ai/skills": {
+   "commit": "e2afeed6be3f5812fcbcedd8eada92a93837f792",
+   "installs": {
+    "developing-genkit-js": 62409
+   }
+  },
+  "google-labs-code/stitch-skills": {
+   "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+   "installs": {
+    "design-md": 75127,
+    "enhance-prompt": 68143,
+    "shadcn-ui": 62324,
+    "stitch-loop": 64947
+   }
+  },
+  "google/agents-cli": {
+   "commit": "e03bee121cbfe5761964b3ddbdc1ac252f45b756",
+   "installs": {
+    "google-agents-cli-adk-code": 661683,
+    "google-agents-cli-deploy": 660643,
+    "google-agents-cli-eval": 658396,
+    "google-agents-cli-observability": 658209,
+    "google-agents-cli-publish": 660489,
+    "google-agents-cli-scaffold": 658245,
+    "google-agents-cli-workflow": 658426
+   }
+  },
+  "googlechrome/modern-web-guidance": {
+   "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+   "installs": {
+    "modern-web-guidance": 123065
+   }
+  },
+  "googleworkspace/cli": {
+   "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
+   "installs": {
+    "gws-calendar": 69460,
+    "gws-calendar-agenda": 56295,
+    "gws-docs": 66800,
+    "gws-docs-write": 57098,
+    "gws-drive": 83432,
+    "gws-gmail": 92078,
+    "gws-gmail-send": 81414,
+    "gws-shared": 74308,
+    "gws-sheets": 67084,
+    "gws-sheets-read": 57152
+   }
+  },
+  "greensock/gsap-skills": {
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "installs": {
+    "gsap-core": 126150,
+    "gsap-frameworks": 103071,
+    "gsap-performance": 115740,
+    "gsap-plugins": 111765,
+    "gsap-react": 110182,
+    "gsap-scrolltrigger": 120462,
+    "gsap-timeline": 117137,
+    "gsap-utils": 107579
+   }
+  },
+  "herdrdev/herdr": {
+   "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+   "installs": {
+    "herdr": 100712
+   }
+  },
+  "heygen-com/hyperframes": {
+   "commit": "892602e4f8257c95a00a553315ca3e09bec647e4",
+   "installs": {
+    "animejs": 70011,
+    "captions-overlay": 65687,
+    "changelog-video": 63095,
+    "css-animations": 72309,
+    "cut-the-curve": 64849,
+    "embedded-captions": 454725,
+    "faceless-explainer": 522870,
+    "figma": 607292,
+    "general-video": 662566,
+    "gsap": 92072,
+    "hyperframes": 2018704,
+    "hyperframes-animation": 1006220,
+    "hyperframes-audio": 664641,
+    "hyperframes-cli": 2042250,
+    "hyperframes-core": 931882,
+    "hyperframes-creative": 917931,
+    "hyperframes-keyframes": 755603,
+    "hyperframes-media": 141734,
+    "hyperframes-registry": 1776681,
+    "hyperframes-studio": 452405,
+    "lottie": 69052,
+    "media-use": 1914552,
+    "motion-doctrine": 66964,
+    "motion-graphics": 515142,
+    "music-to-video": 420086,
+    "oversized-cursor": 63434,
+    "pr-to-video": 450038,
+    "product-launch-video": 540121,
+    "remotion-to-hyperframes": 797447,
+    "reverse-any-video": 535437,
+    "seam-craft": 64482,
+    "slideshow": 699493,
+    "style-sampling": 529297,
+    "tailwind": 70554,
+    "talking-head-recut": 408739,
+    "three": 69325,
+    "waapi": 68693,
+    "website-to-hyperframes": 89315,
+    "website-to-video": 97357
+   }
+  },
+  "higgsfield-ai/skills": {
+   "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+   "installs": {
+    "higgsfield-brandkit": 194907,
+    "higgsfield-faceless-video": 91938,
+    "higgsfield-generate": 315394,
+    "higgsfield-marketplace-cards": 286356,
+    "higgsfield-product-photoshoot": 290736,
+    "higgsfield-soul-id": 289097,
+    "higgsfield-video-explainer": 217255,
+    "higgsfield-websites": 228265,
+    "higgsfield-youtube-thumbnail": 196387
+   }
+  },
+  "iannuttall/seo": {
+   "commit": "56bc393a79b576d497c131b2b2a265c7ab5ad521",
+   "installs": {
+    "seo": 76991
+   }
+  },
+  "insforge/insforge-skills": {
+   "commit": "83cc02fb576c2936253aea4b85fe597dda49ea63",
+   "installs": {
+    "insforge": 70290,
+    "insforge-cli": 70178,
+    "insforge-debug": 66354,
+    "insforge-integrations": 65609
+   }
+  },
+  "intellectronica/agent-skills": {
+   "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+   "installs": {
+    "notion-api": 127439
+   }
+  },
+  "jakubkrehel/make-interfaces-feel-better": {
+   "commit": "9aa32c09fcc396e1bbcab01ab43eb25a7434f12d",
+   "installs": {
+    "make-interfaces-feel-better": 82634
+   }
+  },
+  "jakubkrehel/skills": {
+   "commit": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+   "installs": {
+    "better-typography": 59872,
+    "better-ui": 64596
+   }
+  },
+  "juliusbrussee/caveman": {
+   "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+   "installs": {
+    "cavecrew": 415974,
+    "caveman": 695288,
+    "caveman-commit": 475647,
+    "caveman-compress": 479534,
+    "caveman-discover": 159805,
+    "caveman-evidence-review": 160017,
+    "caveman-explore": 164094,
+    "caveman-help": 460751,
+    "caveman-learn": 162645,
+    "caveman-manage": 159586,
+    "caveman-optimize": 161719,
+    "caveman-review": 471588,
+    "caveman-setup": 158777,
+    "caveman-stats": 422227,
+    "investigate-first": 161688,
+    "lean-build": 160432,
+    "megacave": 81806,
+    "migration": 159365,
+    "safe-refactor": 162914,
+    "surgical-patch": 160970,
+    "ultracave": 84504,
+    "verify-and-stop": 161015
+   }
+  },
+  "larksuite/cli": {
+   "commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+   "installs": {
+    "lark-approval": 491474,
+    "lark-apps": 367159,
+    "lark-attendance": 469000,
+    "lark-base": 527902,
+    "lark-calendar": 520338,
+    "lark-contact": 517780,
+    "lark-doc": 531229,
+    "lark-drive": 524876,
+    "lark-event": 518000,
+    "lark-im": 524638,
+    "lark-mail": 518649,
+    "lark-markdown": 436945,
+    "lark-meeting": 104876,
+    "lark-minutes": 478904,
+    "lark-note": 293242,
+    "lark-okr": 455205,
+    "lark-openapi-explorer": 515892,
+    "lark-shared": 527628,
+    "lark-sheets": 523913,
+    "lark-skill-maker": 515481,
+    "lark-slides": 472157,
+    "lark-task": 521381,
+    "lark-vc": 478691,
+    "lark-vc-agent": 366996,
+    "lark-whiteboard": 521533,
+    "lark-wiki": 523606,
+    "lark-workflow-meeting-summary": 516866,
+    "lark-workflow-standup-report": 516016
+   }
+  },
+  "leonxlnx/taste-skill": {
+   "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+   "installs": {
+    "brandkit": 390893,
+    "design-taste-frontend": 933308,
+    "design-taste-frontend-v1": 330462,
+    "full-output-enforcement": 401178,
+    "gpt-taste": 399640,
+    "high-end-visual-design": 459002,
+    "image-to-code": 386062,
+    "imagegen-frontend-mobile": 373882,
+    "imagegen-frontend-web": 380231,
+    "industrial-brutalist-ui": 397036,
+    "minimalist-ui": 425263,
+    "redesign-existing-projects": 458895,
+    "stitch-design-taste": 394989
+   }
+  },
+  "liarjsdev/liarjs-skills": {
+   "commit": "4068c79209753c74f895a4a5a6d117fcde8d94d1",
+   "installs": {
+    "browser-fingerprint-audit": 170921,
+    "fingerprint-ci-gate": 170789,
+    "fingerprint-failure-triage": 170719,
+    "playwright-stealth-verify": 170880
+   }
+  },
+  "mastra-ai/skills": {
+   "commit": "fc6cd396f9f9eddd4ff2005b63e783868e4c9677",
+   "installs": {
+    "mastra": 129309
+   }
+  },
+  "mattpocock/skills": {
+   "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+   "installs": {
+    "ask-matt": 977287,
+    "batch-grill-me": 61601,
+    "caveman": 214576,
+    "chief-of-staff": 203817,
+    "claude-handoff": 569852,
+    "code-review": 1046771,
+    "codebase-design": 1108936,
+    "design-an-interface": 209131,
+    "diagnose": 227604,
+    "diagnosing-bugs": 1078801,
+    "domain-modeling": 1152361,
+    "edit-article": 192004,
+    "git-guardrails-claude-code": 648948,
+    "grill-me": 1766399,
+    "grill-with-docs": 1494904,
+    "grilling": 1332704,
+    "handoff": 1285799,
+    "implement": 1005656,
+    "implement-spec": 488220,
+    "improve-codebase-architecture": 1416474,
+    "loop-me": 588840,
+    "migrate-to-shoehorn": 622538,
+    "obsidian-vault": 195740,
+    "pr": 375516,
+    "prototype": 1225511,
+    "qa": 198904,
+    "request-refactor-plan": 202670,
+    "research": 944476,
+    "resolving-merge-conflicts": 551395,
+    "retro": 491559,
+    "review": 89890,
+    "scaffold-exercises": 626971,
+    "setup-matt-pocock-skills": 1289916,
+    "setup-pre-commit": 618703,
+    "setup-ts-deep-modules": 514248,
+    "software-factory": 73764,
+    "tdd": 1395274,
+    "teach": 1085168,
+    "to-issues": 339128,
+    "to-prd": 351612,
+    "to-questionnaire": 704344,
+    "to-spec": 956849,
+    "to-tickets": 950666,
+    "triage": 1206340,
+    "ubiquitous-language": 197427,
+    "wait-what": 653371,
+    "wayfinder": 946139,
+    "wizard": 755466,
+    "write-a-skill": 219754,
+    "writing-beats": 629945,
+    "writing-for-agents": 700830,
+    "writing-fragments": 628530,
+    "writing-great-skills": 306780,
+    "writing-shape": 629724,
+    "zoom-out": 219160
+   }
+  },
+  "mcollina/skills": {
+   "commit": "80b0da77af6efaed18e8741d9905cac5b95ead08",
+   "installs": {
+    "fastify-best-practices": 125461
+   }
+  },
+  "microsoft/azure-skills": {
+   "commit": "0d4ddd407ee765b60b432b58b725ee0a7094e19e",
+   "installs": {
+    "airunway-aks-setup": 733914,
+    "appinsights-instrumentation": 940383,
+    "azure-ai": 942671,
+    "azure-aigateway": 939581,
+    "azure-app-onboard": 528145,
+    "azure-app-onboard-prereq": 527934,
+    "azure-appservice-deploy": 115364,
+    "azure-cloud-migrate": 888833,
+    "azure-compliance": 940647,
+    "azure-compute": 896073,
+    "azure-cost": 362649,
+    "azure-cost-optimization": 155407,
+    "azure-deploy": 942215,
+    "azure-diagnostics": 944203,
+    "azure-enterprise-infra-planner": 814416,
+    "azure-hosted-copilot-sdk": 355277,
+    "azure-kubernetes": 808789,
+    "azure-kusto": 939979,
+    "azure-messaging": 931237,
+    "azure-observability": 86214,
+    "azure-prepare": 943269,
+    "azure-quotas": 844617,
+    "azure-rbac": 396677,
+    "azure-reliability": 673375,
+    "azure-resource-lookup": 940350,
+    "azure-resource-visualizer": 940298,
+    "azure-storage": 941037,
+    "azure-upgrade": 837755,
+    "azure-validate": 941912,
+    "discover-azure-skills": 419337,
+    "entra-agent-id": 710023,
+    "entra-app-registration": 940322,
+    "microsoft-foundry": 953729,
+    "python-appservice-deploy": 488261
+   }
+  },
+  "microsoft/playwright-cli": {
+   "commit": "e21cc1fbaaff0f57dedc4e1a07f174978f729403",
+   "installs": {
+    "playwright-cli": 251969
+   }
+  },
+  "momentic-ai/skills": {
+   "commit": "357173fda412d560ac1241fd1fdb8e77835d3511",
+   "installs": {
+    "momentic-result-classification": 68514,
+    "momentic-test": 68597
+   }
+  },
+  "msmps/opentui-skill": {
+   "commit": "0d61d6d89e3807528fd997c632c5745422e30cae",
+   "installs": {
+    "opentui": 64793
+   }
+  },
+  "mvanhorn/last30days-skill": {
+   "commit": "d95277f2d684b4004383158cd71772e82dfd5cdb",
+   "installs": {
+    "last30days": 85417
+   }
+  },
+  "neondatabase/agent-skills": {
+   "commit": "5f2ade383126f871c904c69c166b07026709302a",
+   "installs": {
+    "neon": 296022,
+    "neon-ai-gateway": 68722,
+    "neon-auth": 61749,
+    "neon-functions": 69160,
+    "neon-object-storage": 69651,
+    "neon-postgres": 343629
+   }
+  },
+  "nexscope-ai/amazon-skills": {
+   "commit": "2bcb8cb019cfac6a1e420b11f86209df5ea47686",
+   "installs": {
+    "amazon-product-research": 78721
+   }
+  },
+  "nexscope-ai/ecommerce-skills": {
+   "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+   "installs": {
+    "cross-border-ecommerce": 63652
+   }
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "commit": "5d580c32798bb449a667760551e4aeec8c257093",
+   "installs": {
+    "banner-design": 75146,
+    "brand": 74745,
+    "design": 76576,
+    "design-system": 79730,
+    "slides": 73505,
+    "ui-styling": 76418,
+    "ui-ux-pro-max": 533572
+   }
+  },
+  "nozomio-labs/nia-skill": {
+   "commit": "b253a81f257d219f9842d864f9991be287bfc66f",
+   "installs": {
+    "nia": 56439
+   }
+  },
+  "nrwl/nx-ai-agents-config": {
+   "commit": "3346cd3c4a9dbd40c2b3bf6cb2dc2590d684f840",
+   "installs": {
+    "nx-workspace": 118823
+   }
+  },
+  "nutlope/hallmark": {
+   "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+   "installs": {
+    "hallmark": 173688
+   }
+  },
+  "obra/superpowers": {
+   "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+   "installs": {
+    "brainstorming": 477455,
+    "diagnosing-superpowers": 68407,
+    "dispatching-parallel-agents": 273276,
+    "executing-plans": 302047,
+    "finishing-a-development-branch": 269605,
+    "receiving-code-review": 278491,
+    "requesting-code-review": 321885,
+    "subagent-driven-development": 294914,
+    "systematic-debugging": 389575,
+    "test-driven-development": 324008,
+    "using-git-worktrees": 272376,
+    "using-superpowers": 325731,
+    "verification-before-completion": 327905,
+    "writing-plans": 347644,
+    "writing-skills": 272786
+   }
+  },
+  "obsidianmd/obsidian-skills": {
+   "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+   "installs": {
+    "defuddle": 84595,
+    "json-canvas": 85461,
+    "obsidian-bases": 91347,
+    "obsidian-cli": 96430,
+    "obsidian-markdown": 107976
+   }
+  },
+  "op7418/humanizer-zh": {
+   "commit": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+   "installs": {
+    "humanizer-zh": 65730
+   }
+  },
+  "pbakaus/impeccable": {
+   "commit": "baf94cc174f06237455ae511b7c0fff5ee38390f",
+   "installs": {
+    "adapt": 81722,
+    "animate": 81733,
+    "audit": 81861,
+    "bolder": 80009,
+    "clarify": 81213,
+    "colorize": 80877,
+    "critique": 82640,
+    "delight": 79847,
+    "distill": 79458,
+    "impeccable": 511636,
+    "optimize": 81057,
+    "overdrive": 62766,
+    "polish": 85174,
+    "quieter": 78655,
+    "typeset": 64671
+   }
+  },
+  "prisma/skills": {
+   "commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+   "installs": {
+    "prisma-cli": 496166,
+    "prisma-client-api": 499825,
+    "prisma-compute": 477499,
+    "prisma-database-setup": 496533,
+    "prisma-driver-adapter-implementation": 482646,
+    "prisma-mongodb-upgrade": 475563,
+    "prisma-orm-setup": 174769,
+    "prisma-postgres": 487904,
+    "prisma-postgres-setup": 482821,
+    "prisma-postgres-upgrade": 78851,
+    "prisma-upgrade-v7": 482446
+   }
+  },
+  "remotion-dev/skills": {
+   "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+   "installs": {
+    "remotion-best-practices": 1164062,
+    "remotion-captions": 657429,
+    "remotion-create": 657585,
+    "remotion-docs": 636143,
+    "remotion-elements": 234210,
+    "remotion-interactivity": 637109,
+    "remotion-license": 392470,
+    "remotion-maps": 619220,
+    "remotion-markup": 647631,
+    "remotion-multimedia": 624115,
+    "remotion-render": 661434,
+    "remotion-saas": 633417,
+    "remotion-studio": 616347,
+    "remotion-upgrade": 625694
+   }
+  },
+  "resciencelab/opc-skills": {
+   "commit": "d36e05018cb0408cfd8b308cd6cd991872307897",
+   "installs": {
+    "seo-geo": 62506
+   }
+  },
+  "shadcn-ui/ui": {
+   "commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd",
+   "installs": {
+    "shadcn": 201266
+   }
+  },
+  "shadcn/ui": {
+   "commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd",
+   "installs": {
+    "shadcn": 271099
+   }
+  },
+  "solana-foundation/solana-dev-skill": {
+   "commit": "748762f824beb7bad80d383397b2999301b03899",
+   "installs": {
+    "solana-dev": 132398
+   }
+  },
+  "spillwavesolutions/design-doc-mermaid": {
+   "commit": "c36d83503d2ba9c1e51638dc2d8a34758a377dea",
+   "installs": {
+    "design-doc-mermaid": 124823
+   }
+  },
+  "squirrelscan/skills": {
+   "commit": "010b45fb984c20a52a3f13af0ace1c876ca65030",
+   "installs": {
+    "audit-website": 82702
+   }
+  },
+  "stablyai/orca": {
+   "commit": "ba390c19eb3561506ff7df7e0423a84f59045435",
+   "installs": {
+    "computer-use": 241906,
+    "orca-cli": 372372,
+    "orchestration": 365206
+   }
+  },
+  "stripe/ai": {
+   "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
+   "installs": {
+    "stripe-best-practices": 110830,
+    "stripe-projects": 76727,
+    "upgrade-stripe": 76493
+   }
+  },
+  "supabase/agent-skills": {
+   "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+   "installs": {
+    "supabase": 399005,
+    "supabase-postgres-best-practices": 530819
+   }
+  },
+  "tencent/wechatreading": {
+   "commit": "0db7d475d3fa959fa630d47b7df3fbc0c92ee3c9",
+   "installs": {
+    "weread-skills": 71379
+   }
+  },
+  "tt-a1i/archify": {
+   "commit": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8",
+   "installs": {
+    "archify": 209977
+   }
+  },
+  "typesafe-ai/skills": {
+   "commit": "302eea662c54bca6730873fe245bec1d69ebc23d",
+   "installs": {
+    "typesafe-ai": 105482
+   }
+  },
+  "useosint/skills": {
+   "commit": "06243a5620b0c9c97502edd4ee9e31995a3bdccd",
+   "installs": {
+    "find-the-original-image": 56714,
+    "investigate-without-getting-made": 58319,
+    "is-this-photo-real": 58409,
+    "what-leaked-about-you": 57911
+   }
+  },
+  "vercel-labs/agent-browser": {
+   "commit": "335ab46ba904ae5f899f7024edbcd93d2464e705",
+   "installs": {
+    "agent-browser": 2254885
+   }
+  },
+  "vercel-labs/agent-skills": {
+   "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+   "installs": {
+    "deploy-to-vercel": 239265,
+    "vercel-cli-with-tokens": 193734,
+    "vercel-composition-patterns": 524917,
+    "vercel-optimize": 171341,
+    "vercel-react-best-practices": 1018767,
+    "vercel-react-native-skills": 322604,
+    "vercel-react-view-transitions": 237207,
+    "web-design-guidelines": 1020848,
+    "writing-guidelines": 169150
+   }
+  },
+  "vercel-labs/skills": {
+   "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
+   "installs": {
+    "find-skills": 4920218
+   }
+  },
+  "vercel/ai": {
+   "commit": "5c5b6c36ce27dcc1ef5fbe9b3120d04bbdd6abfa",
+   "installs": {
+    "ai-sdk": 74617
+   }
+  },
+  "vercel/turborepo": {
+   "commit": "fcde22e98cd0cec9f576771457c8b52ec9dcb632",
+   "installs": {
+    "turborepo": 100444
+   }
+  },
+  "wind-alice/alicemarket": {
+   "commit": "6834eea7a216091cb91aa5bc013cc4e5d9ee262f",
+   "installs": {
+    "wind-mcp-skill": 288423
+   }
+  },
+  "wshobson/agents": {
+   "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+   "installs": {
+    "tailwind-design-system": 81096,
+    "typescript-advanced-types": 111030
+   }
+  }
+ },
+ "license_files": {
+  "0xNyk/council-of-high-intelligence/92d5ab2716c92a5a5a63c7e8606835c1c0a53cdc/LICENSE": {
+   "repo": "0xNyk/council-of-high-intelligence",
+   "commit": "92d5ab2716c92a5a5a63c7e8606835c1c0a53cdc",
+   "path": "LICENSE"
+  },
+  "263311487-ux/falsify/main/LICENSE": {
+   "repo": "263311487-ux/falsify",
+   "commit": "bbb86dcf4f2dcf61f1e0022647884ef7f7b9cf87",
+   "path": "LICENSE"
+  },
+  "5dive-ai/skills/main/LICENSE": {
+   "repo": "5dive-ai/skills",
+   "commit": "a6b3b9d5b9c25da1ebf778eaca4973de7b42a610",
+   "path": "LICENSE"
+  },
+  "AIPID72/mt5-backtest-ecn-auditor/41f50bed0be4498bf06c575f1d717693965ffc9a/LICENSE": {
+   "repo": "AIPID72/mt5-backtest-ecn-auditor",
+   "commit": "41f50bed0be4498bf06c575f1d717693965ffc9a",
+   "path": "LICENSE"
+  },
+  "ARYAN007H/agent-skills/main/LICENSE": {
+   "repo": "ARYAN007H/agent-skills",
+   "commit": "234c655f7e2a686f5151286af24bdb85613d23c6",
+   "path": "LICENSE"
+  },
+  "AltoRank/altorank/main/LICENSE": {
+   "repo": "AltoRank/altorank",
+   "commit": "ce016c57a36aff82984b2df043521f35b6beedb4",
+   "path": "LICENSE"
+  },
+  "AnnenkovLabs/dopamine-talk/b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b/LICENSE": {
+   "repo": "AnnenkovLabs/dopamine-talk",
+   "commit": "b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b",
+   "path": "LICENSE"
+  },
+  "BagelHole/DevOps-Security-Agent-Skills/main/LICENSE": {
+   "repo": "BagelHole/DevOps-Security-Agent-Skills",
+   "commit": "0365f57a079b1332f95cf26e31dd2d5332a8399f",
+   "path": "LICENSE"
+  },
+  "BuyWhere/buywhere-mcp/eeb06674c9a22dcd103adecbed5a66c9473f55d7/LICENSE": {
+   "repo": "BuyWhere/buywhere-mcp",
+   "commit": "eeb06674c9a22dcd103adecbed5a66c9473f55d7",
+   "path": "LICENSE"
+  },
+  "ChrisWiles/claude-code-showcase/main/README.md": {
+   "repo": "ChrisWiles/claude-code-showcase",
+   "commit": "a95518f0cb67e86230119da40429169bc4c35a6f",
+   "path": "README.md"
+  },
+  "Clagoss/claude-code-para-disenadores/main/LICENSE": {
+   "repo": "Clagoss/claude-code-para-disenadores",
+   "commit": "dea91df8565dc985e431f4d071b17af3c8c286c9",
+   "path": "LICENSE"
+  },
+  "Continuum-AI-Corp/OrcaPromptVault/main/LICENSE": {
+   "repo": "Continuum-AI-Corp/OrcaPromptVault",
+   "commit": "33ce5a020cfcb5fe747d40d0a89e84743fabdd40",
+   "path": "LICENSE"
+  },
+  "CraftCamp1/mcp-config-guard/b6780c9937c03cb5474fcf143fba3348a9140179/LICENSE": {
+   "repo": "CraftCamp1/mcp-config-guard",
+   "commit": "b6780c9937c03cb5474fcf143fba3348a9140179",
+   "path": "LICENSE"
+  },
+  "DannyMac180/skills/d31bdc9679ff2e51677981c2d6781cf53669a4f0/LICENSE": {
+   "repo": "DannyMac180/skills",
+   "commit": "d31bdc9679ff2e51677981c2d6781cf53669a4f0",
+   "path": "LICENSE"
+  },
+  "Dimillian/Skills/main/LICENSE": {
+   "repo": "Dimillian/Skills",
+   "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+   "path": "LICENSE"
+  },
+  "Forward-Future/loop-library/main/LICENSE": {
+   "repo": "Forward-Future/loop-library",
+   "commit": "75966cbd572a4185064971c9fe5e9c52e8f8456d",
+   "path": "LICENSE"
+  },
+  "Genefold/arrowspace-skills/main/LICENSE": {
+   "repo": "Genefold/arrowspace-skills",
+   "commit": "d7e0cfe1a65db9280c46c686e922fe186796d915",
+   "path": "LICENSE"
+  },
+  "Guerrier-florian/eu-web-compliance/main/LICENSE": {
+   "repo": "Guerrier-florian/eu-web-compliance",
+   "commit": "06c34f969b61d952bdbd9440ef0a773d504e1f63",
+   "path": "LICENSE"
+  },
+  "Guerrier-florian/wp-acf-to-blocks/main/LICENSE": {
+   "repo": "Guerrier-florian/wp-acf-to-blocks",
+   "commit": "1f107c0407bca1ae3a6fff3ab632078e4e6f4789",
+   "path": "LICENSE"
+  },
+  "HEOJUNFO/ai-film-crew/533f61be2741c10932c6c86e47777cac9ffe3fe4/LICENSE": {
+   "repo": "HEOJUNFO/ai-film-crew",
+   "commit": "533f61be2741c10932c6c86e47777cac9ffe3fe4",
+   "path": "LICENSE"
+  },
+  "Hithink-Tech-Org/ThsFund-Skill/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b/LICENSE": {
+   "repo": "Hithink-Tech-Org/ThsFund-Skill",
+   "commit": "1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b",
+   "path": "LICENSE"
+  },
+  "HopLittleBunny/write-like-me/0d07aa99fbb4a21662abad46c17fa54357021b3d/LICENSE": {
+   "repo": "HopLittleBunny/write-like-me",
+   "commit": "0d07aa99fbb4a21662abad46c17fa54357021b3d",
+   "path": "LICENSE"
+  },
+  "Illyism/seo-skills/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md": {
+   "repo": "Illyism/seo-skills",
+   "commit": "a158c36a1c2c84a44ee7a1ae69c009caf73e1a35",
+   "path": "README.md"
+  },
+  "Intelligent-Internet/II-Commons-Skills/main/LICENSE": {
+   "repo": "Intelligent-Internet/II-Commons-Skills",
+   "commit": "613be7d9eb4a3f4086145f6ef17c83929414f994",
+   "path": "LICENSE"
+  },
+  "Kadajett/cockney/master/LICENSE": {
+   "repo": "Kadajett/cockney",
+   "commit": "9d65e6eb0f20f6e52417c7b44bc92edee38c65bb",
+   "path": "LICENSE"
+  },
+  "Keviniscool-boy/onboard/main/LICENSE": {
+   "repo": "Keviniscool-boy/onboard",
+   "commit": "7b9dbb282d82deec20c1d056271e51ee777a0c6a",
+   "path": "LICENSE"
+  },
+  "LambdaTest/agent-skills/main/LICENSE": {
+   "repo": "LambdaTest/agent-skills",
+   "commit": "871e5eedaa9daba1f92319d13658027bbeccd7f9",
+   "path": "LICENSE"
+  },
+  "Linji-x/spec-driven-loop/v1.0.0/LICENSE": {
+   "repo": "Linji-x/spec-driven-loop",
+   "commit": "a58d1904831b1555eca61e1e692dda3d26c49198",
+   "path": "LICENSE"
+  },
+  "LumioGames/vibe-game-publishing/8a3dea94a8007d88f37b58c34f22748ce9046649/LICENSE": {
+   "repo": "LumioGames/vibe-game-publishing",
+   "commit": "8a3dea94a8007d88f37b58c34f22748ce9046649",
+   "path": "LICENSE"
+  },
+  "LydiaTools/show-the-change/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/LICENSE": {
+   "repo": "LydiaTools/show-the-change",
+   "commit": "f81d5bd297cea1014e2a52b8744e1dd4a2136c18",
+   "path": "LICENSE"
+  },
+  "MaTriXy/skills-shpigford/bdd6f84e38e460246079dd44755c587522ddf60e/LICENSE": {
+   "repo": "MaTriXy/skills-shpigford",
+   "commit": "bdd6f84e38e460246079dd44755c587522ddf60e",
+   "path": "LICENSE"
+  },
+  "MariosTheof/pc-parts-sold-prices/f80c5ef656b93256d136f9063a75c16027c28136/LICENSE": {
+   "repo": "MariosTheof/pc-parts-sold-prices",
+   "commit": "f80c5ef656b93256d136f9063a75c16027c28136",
+   "path": "LICENSE"
+  },
+  "MetcalfSolutions/Satori/v6.5.5/LICENSE": {
+   "repo": "MetcalfSolutions/Satori",
+   "commit": "e644dd9b2cd6ab58ba0e8289f09eb2654dd610a6",
+   "path": "LICENSE"
+  },
+  "Moh4696/open-3d-skills/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE": {
+   "repo": "Moh4696/open-3d-skills",
+   "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+   "path": "LICENSE"
+  },
+  "MohamedAbdallah-14/unslop/main/LICENSE": {
+   "repo": "MohamedAbdallah-14/unslop",
+   "commit": "0cf9e9e4c5a73dfef6484574cee4e52fb03603b8",
+   "path": "LICENSE"
+  },
+  "MohammadHijjawi97/since-cutoff/f2108c13c112dce0ca3597b5a2b79ca01afa7b80/LICENSE": {
+   "repo": "MohammadHijjawi97/since-cutoff",
+   "commit": "f2108c13c112dce0ca3597b5a2b79ca01afa7b80",
+   "path": "LICENSE"
+  },
+  "Necmttn/ax/main/LICENSE": {
+   "repo": "Necmttn/ax",
+   "commit": "fca259c0f7accfdac756ac323924bde8732fd9c0",
+   "path": "LICENSE"
+  },
+  "NeoLabHQ/context-engineering-kit/49be11a06d5e2a8c31e924ef55a771d9229fbca2/LICENSE": {
+   "repo": "NeoLabHQ/context-engineering-kit",
+   "commit": "49be11a06d5e2a8c31e924ef55a771d9229fbca2",
+   "path": "LICENSE"
+  },
+  "Nullclear-Protocol/nullclear/main/LICENSE": {
+   "repo": "Nullclear-Protocol/nullclear",
+   "commit": "90dcb2f8381f4a9a3e28e9735b670fdba3e217b4",
+   "path": "LICENSE"
+  },
+  "Optim-Agent/optim-agent/main/LICENSE": {
+   "repo": "Optim-Agent/optim-agent",
+   "commit": "39e5f94b5e19d041a9175407ac0ea41c101d100e",
+   "path": "LICENSE"
+  },
+  "Orkas-AI/Orkas-VideoStudio/dd4a0f40b2bc6c6b0fe6f2e732c9540ffffefe08/LICENSE": {
+   "repo": "Orkas-AI/Orkas-VideoStudio",
+   "commit": "dd4a0f40b2bc6c6b0fe6f2e732c9540ffffefe08",
+   "path": "LICENSE"
+  },
+  "Outreachgenie/outreachgenie-linkedin-mcp/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit/LICENSE": {
+   "repo": "Outreachgenie/outreachgenie-linkedin-mcp",
+   "commit": "0d0447f599fd161eed4385b72c475f0f887c1bd9",
+   "path": "skills/outreachgenie-list-audit/LICENSE"
+  },
+  "Pazificateur69/tokenleak/main/LICENSE": {
+   "repo": "Pazificateur69/tokenleak",
+   "commit": "d6002c6d00be8dd96e871cd7781ade5e52ed06f2",
+   "path": "LICENSE"
+  },
+  "Quinnod345/ponder/5f81a6db4586a42bd554d9a3d5279d4b587ff018/LICENSE": {
+   "repo": "Quinnod345/ponder",
+   "commit": "5f81a6db4586a42bd554d9a3d5279d4b587ff018",
+   "path": "LICENSE"
+  },
+  "RaphaelAI-OpenLab/raphael-agent-skills/118591825da62546d8f594c4aa488b6ce98355e7/LICENSE": {
+   "repo": "RaphaelAI-OpenLab/raphael-agent-skills",
+   "commit": "118591825da62546d8f594c4aa488b6ce98355e7",
+   "path": "LICENSE"
+  },
+  "Reak-Z/mcd-secret-menu-lab/main/LICENSE": {
+   "repo": "Reak-Z/mcd-secret-menu-lab",
+   "commit": "f0fff6844a0aec169ea676871736673bb9709cee",
+   "path": "LICENSE"
+  },
+  "Sharrmavishal/operating-kit/main/LICENSE": {
+   "repo": "Sharrmavishal/operating-kit",
+   "commit": "1ad1df770e51385bdbf1d8ec568bd6e15d7de8c4",
+   "path": "LICENSE"
+  },
+  "Skyvern-AI/skyvern/main/LICENSE": {
+   "repo": "Skyvern-AI/skyvern",
+   "commit": "7e2147afb267ce688391a75d6a68fbbc73b33ccb",
+   "path": "LICENSE"
+  },
+  "Slashworks-biz/idea-os/main/LICENSE": {
+   "repo": "Slashworks-biz/idea-os",
+   "commit": "2417d626d16838efeb2a99bebe45425be63cc6d6",
+   "path": "LICENSE"
+  },
+  "Tivrin/tivrin-claude-cursor-skills/d1dbe5db3bece6ba895a46fcec511c9e9dcd9d88/LICENSE": {
+   "repo": "Tivrin/tivrin-claude-cursor-skills",
+   "commit": "d1dbe5db3bece6ba895a46fcec511c9e9dcd9d88",
+   "path": "LICENSE"
+  },
+  "TobeMagic/deepseek-harness-bluebook/main/LICENSE": {
+   "repo": "TobeMagic/deepseek-harness-bluebook",
+   "commit": "c302432b3a7e004079113d13e52e597056dcfb67",
+   "path": "LICENSE"
+  },
+  "Tomsabay/dialectic-agent-kit/c8b8751a182b59146d768df9d1221c68a53a7d72/LICENSE": {
+   "repo": "Tomsabay/dialectic-agent-kit",
+   "commit": "c8b8751a182b59146d768df9d1221c68a53a7d72",
+   "path": "LICENSE"
+  },
+  "Tomsabay/ios-appstore-preflight/93984fa151fb593484fd32df07798034fcc2c4fd/LICENSE": {
+   "repo": "Tomsabay/ios-appstore-preflight",
+   "commit": "93984fa151fb593484fd32df07798034fcc2c4fd",
+   "path": "LICENSE"
+  },
+  "Tomsabay/quant-backtest-guard/d87321f45273af0e55218385d2dec8861327efda/LICENSE": {
+   "repo": "Tomsabay/quant-backtest-guard",
+   "commit": "d87321f45273af0e55218385d2dec8861327efda",
+   "path": "LICENSE"
+  },
+  "Tomsabay/vibe-security-guard/e34ffb1c6711b6ac3ae2eb891a8e8a87be5700c9/LICENSE": {
+   "repo": "Tomsabay/vibe-security-guard",
+   "commit": "e34ffb1c6711b6ac3ae2eb891a8e8a87be5700c9",
+   "path": "LICENSE"
+  },
+  "Vic-Chen-160/ikea-style-manual/975c91e8048922bd18248663080a806722f44d23/LICENSE": {
+   "repo": "Vic-Chen-160/ikea-style-manual",
+   "commit": "975c91e8048922bd18248663080a806722f44d23",
+   "path": "LICENSE"
+  },
+  "YannisKiefer/harvey-specter/372bac9104d7511d8cf64a9bd10d9e7de461af0e/LICENSE": {
+   "repo": "YannisKiefer/harvey-specter",
+   "commit": "372bac9104d7511d8cf64a9bd10d9e7de461af0e",
+   "path": "LICENSE"
+  },
+  "ZeroPointRepo/youtube-skills/main/LICENSE": {
+   "repo": "ZeroPointRepo/youtube-skills",
+   "commit": "4f7994b94e7d5e250c3b51102d609992e04d5d0d",
+   "path": "LICENSE"
+  },
+  "ZeroPointRepo/zillow-skills/main/LICENSE": {
+   "repo": "ZeroPointRepo/zillow-skills",
+   "commit": "93f2a57520496fa62e49e56b5e75daae47b54a79",
+   "path": "LICENSE"
+  },
+  "ZhuLinsen/alphasift/2ef343a580d84fd67f197bc52d0c30fc5819f292/LICENSE": {
+   "repo": "ZhuLinsen/alphasift",
+   "commit": "2ef343a580d84fd67f197bc52d0c30fc5819f292",
+   "path": "LICENSE"
+  },
+  "Zoybzo/gemlatch-delegate-skill/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/LICENSE": {
+   "repo": "Zoybzo/gemlatch-delegate-skill",
+   "commit": "7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8",
+   "path": "LICENSE"
+  },
+  "accesslint/skills/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md": {
+   "repo": "accesslint/skills",
+   "commit": "284bcaf6c22b5493d57946aabe26ddfd414c5e70",
+   "path": "README.md"
+  },
+  "addyosmani/agent-skills/main/LICENSE": {
+   "repo": "addyosmani/agent-skills",
+   "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+   "path": "LICENSE"
+  },
+  "agent-frontier/wgm/main/LICENSE": {
+   "repo": "agent-frontier/wgm",
+   "commit": "71f1ccc1ff4c723d77ceeeb14ab2a72dcf3e4d74",
+   "path": "LICENSE"
+  },
+  "agentbody/skills/main/LICENSE": {
+   "repo": "agentbody/skills",
+   "commit": "2aba22eb7b8b63adf5f98de67a40a2e17d80bc38",
+   "path": "LICENSE"
+  },
+  "agricidaniel/claude-seo/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE": {
+   "repo": "agricidaniel/claude-seo",
+   "commit": "eba939c1a390fca5551bf5b1daa269206bde00f7",
+   "path": "LICENSE"
+  },
+  "alexprivalov/boost-asio-skill/main/LICENSE": {
+   "repo": "alexprivalov/boost-asio-skill",
+   "commit": "5554ebf07279405b9085d1a8b680b34dcc777c90",
+   "path": "LICENSE"
+  },
+  "alexyc9381/shark-skill/main/LICENSE": {
+   "repo": "alexyc9381/shark-skill",
+   "commit": "9800fb3b13be67a0ab49ea05d120c6a90b3e2b6d",
+   "path": "LICENSE"
+  },
+  "alfredtech2026/shopify-app-review-brief/main/LICENSE": {
+   "repo": "alfredtech2026/shopify-app-review-brief",
+   "commit": "d0ba0611a6ee36af9fbff80452e6f31b1f04d2fa",
+   "path": "LICENSE"
+  },
+  "amElnagdy/delegate-skills/master/LICENSE": {
+   "repo": "amElnagdy/delegate-skills",
+   "commit": "5963d05336c3d017ee9b025ad6954173ad8279e2",
+   "path": "LICENSE"
+  },
+  "andrew-hanzhou-li/claude-smart-voice/3eac1111adf6d7269e0133898b811e4bd99c660f/LICENSE": {
+   "repo": "andrew-hanzhou-li/claude-smart-voice",
+   "commit": "3eac1111adf6d7269e0133898b811e4bd99c660f",
+   "path": "LICENSE"
+  },
+  "angelon000/sonnaru-mcp/22aa68e8a482a29bf80896a1b9453c1b89592fff/LICENSE": {
+   "repo": "angelon000/sonnaru-mcp",
+   "commit": "22aa68e8a482a29bf80896a1b9453c1b89592fff",
+   "path": "LICENSE"
+  },
+  "anzy-renlab-ai/pronounce/83381775b52d8e66d39afcfb43c502d2e55cc14c/LICENSE": {
+   "repo": "anzy-renlab-ai/pronounce",
+   "commit": "83381775b52d8e66d39afcfb43c502d2e55cc14c",
+   "path": "LICENSE"
+  },
+  "arcmira/mcp/v0.10.6/plugins/arcmira/LICENSE": {
+   "repo": "arcmira/mcp",
+   "commit": "1e92292c1ed0f287b811e9cd211c71feba323a0a",
+   "path": "plugins/arcmira/LICENSE"
+  },
+  "arjun988/blender-skills/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE": {
+   "repo": "arjun988/blender-skills",
+   "commit": "7b6c2b12b00c9774d4e504f785db32ce9761f250",
+   "path": "LICENSE"
+  },
+  "arla6ka/design.how/1ce5304466db2ba47a7a7524603e86df77c702bd/LICENSE": {
+   "repo": "arla6ka/design.how",
+   "commit": "1ce5304466db2ba47a7a7524603e86df77c702bd",
+   "path": "LICENSE"
+  },
+  "atdy/maoxuan-product-agent/main/LICENSE": {
+   "repo": "atdy/maoxuan-product-agent",
+   "commit": "4e73dff057ef24a1acc185b03e384769e3961e65",
+   "path": "LICENSE"
+  },
+  "auraflaa/yolf/51845de4e2fb6db3e7b150405853e7fe9761f719/LICENSE": {
+   "repo": "auraflaa/yolf",
+   "commit": "51845de4e2fb6db3e7b150405853e7fe9761f719",
+   "path": "LICENSE"
+  },
+  "autorekt/autorekt/38fc5a155cc8f6ab3ce2f49f719453d8434c9cf1/LICENSE": {
+   "repo": "autorekt/autorekt",
+   "commit": "38fc5a155cc8f6ab3ce2f49f719453d8434c9cf1",
+   "path": "LICENSE"
+  },
+  "avivgerz-hue/vibe-shield/81cc23361ab7f147487ea68ba17bd6f23cbbade7/LICENSE": {
+   "repo": "avivgerz-hue/vibe-shield",
+   "commit": "81cc23361ab7f147487ea68ba17bd6f23cbbade7",
+   "path": "LICENSE"
+  },
+  "ayghri/i-have-adhd/main/LICENSE": {
+   "repo": "ayghri/i-have-adhd",
+   "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+   "path": "LICENSE"
+  },
+  "bgdnkor/agent-skill-guard/463012ccd177040d06039c3f7d684e16fda11b29/LICENSE": {
+   "repo": "bgdnkor/agent-skill-guard",
+   "commit": "463012ccd177040d06039c3f7d684e16fda11b29",
+   "path": "LICENSE"
+  },
+  "bin1874/before-you-build-skill/main/LICENSE": {
+   "repo": "bin1874/before-you-build-skill",
+   "commit": "7b79df801ab6c29186ef45aedec7d49b3e68af31",
+   "path": "LICENSE"
+  },
+  "bitjaru/styleseed/main/LICENSE": {
+   "repo": "bitjaru/styleseed",
+   "commit": "6f890b33f7e0515370dda30f8016634981bc7aff",
+   "path": "LICENSE"
+  },
+  "bittee/packopt-mcp/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/LICENSE": {
+   "repo": "bittee/packopt-mcp",
+   "commit": "ef9688b2132d0cb249b6b46d173d24d6c0afbe33",
+   "path": "LICENSE"
+  },
+  "blockvectra/agent-quickstart/9103506405cdabf2f98aefca88363085781873d1/LICENSE": {
+   "repo": "blockvectra/agent-quickstart",
+   "commit": "9103506405cdabf2f98aefca88363085781873d1",
+   "path": "LICENSE"
+  },
+  "boringmarketer/boring-marketing-skills/7c6678c857fe514f79396ea607aa2a56ea82e676/LICENSE": {
+   "repo": "boringmarketer/boring-marketing-skills",
+   "commit": "7c6678c857fe514f79396ea607aa2a56ea82e676",
+   "path": "LICENSE"
+  },
+  "c2g-dev/city2graph/981f328a2cf891fa7f3b0f31b1dfdb0dbbc5df0d/LICENSE": {
+   "repo": "c2g-dev/city2graph",
+   "commit": "981f328a2cf891fa7f3b0f31b1dfdb0dbbc5df0d",
+   "path": "LICENSE"
+  },
+  "career-ops-hq/career-ops/main/LICENSE": {
+   "repo": "career-ops-hq/career-ops",
+   "commit": "9f657a7a14e95df7462d3cc645533befdd6a2f8d",
+   "path": "LICENSE"
+  },
+  "ch040602/mdpr-skill/main/LICENSE": {
+   "repo": "ch040602/mdpr-skill",
+   "commit": "8ac97ccf1d1920ee7b1bedd9c46f1ccafda4c2d7",
+   "path": "LICENSE"
+  },
+  "chaunsin/agent-skills/master/LICENSE": {
+   "repo": "chaunsin/agent-skills",
+   "commit": "cfa0c20c9ad9fca33f1ec76c83751f4379deb8ce",
+   "path": "LICENSE"
+  },
+  "cherry-nft/shuffle-social-calendar/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE": {
+   "repo": "cherry-nft/shuffle-social-calendar",
+   "commit": "2ae61e6ce60f8e50717c902cab41d8dea73d66f2",
+   "path": "LICENSE"
+  },
+  "chriswiles/claude-code-showcase/a95518f0cb67e86230119da40429169bc4c35a6f/README.md": {
+   "repo": "chriswiles/claude-code-showcase",
+   "commit": "a95518f0cb67e86230119da40429169bc4c35a6f",
+   "path": "README.md"
+  },
+  "cis2042/ux3-product-design-harness/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness/LICENSE": {
+   "repo": "cis2042/ux3-product-design-harness",
+   "commit": "7f9f724c5e31813d1c35767f9f454fe9a1e96891",
+   "path": "skills/product-design-harness/LICENSE"
+  },
+  "codegiveness/kernel-prompt/main/LICENSE": {
+   "repo": "codegiveness/kernel-prompt",
+   "commit": "2b18c1dbd1cc3fceb3ecd617d50a2609deb481d5",
+   "path": "LICENSE"
+  },
+  "composiohq/awesome-claude-skills/594368e801abaae38ced27706fb6d8387b08f98f/README.md": {
+   "repo": "composiohq/awesome-claude-skills",
+   "commit": "594368e801abaae38ced27706fb6d8387b08f98f",
+   "path": "README.md"
+  },
+  "connerkward/ckw-design-skill/main/LICENSE": {
+   "repo": "connerkward/ckw-design-skill",
+   "commit": "c8de7c8e9279648a2cbeb4021508b874e88d41f1",
+   "path": "LICENSE"
+  },
+  "cooleryu/opengeo/4510302178747b471e314a4ce6d61908f248f16b/LICENSE": {
+   "repo": "cooleryu/opengeo",
+   "commit": "4510302178747b471e314a4ce6d61908f248f16b",
+   "path": "LICENSE"
+  },
+  "coreyhaines31/marketingskills/9d4d29a795113c492b22e01c9b48a8396e140b8d/LICENSE": {
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "9d4d29a795113c492b22e01c9b48a8396e140b8d",
+   "path": "LICENSE"
+  },
+  "coreyhaines31/marketingskills/df4c6bc132fe77294b24f254d627206edf7966ec/README.md": {
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "df4c6bc132fe77294b24f254d627206edf7966ec",
+   "path": "README.md"
+  },
+  "coreyhaines31/marketingskills/main/LICENSE": {
+   "repo": "coreyhaines31/marketingskills",
+   "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+   "path": "LICENSE"
+  },
+  "dair-ai/dair-academy-plugins/main/README.md": {
+   "repo": "dair-ai/dair-academy-plugins",
+   "commit": "0abffdcb374644c77b2aabf02f694e15f85ebc16",
+   "path": "README.md"
+  },
+  "danhe6/skeleton-first/a1d15141ee1477e65970db363d6438b78a17ff9e/LICENSE": {
+   "repo": "danhe6/skeleton-first",
+   "commit": "a1d15141ee1477e65970db363d6438b78a17ff9e",
+   "path": "LICENSE"
+  },
+  "davidondrej/skills/main/LICENSE": {
+   "repo": "davidondrej/skills",
+   "commit": "ba3a9db3bc239eda1f86602ef9e105777e63dec2",
+   "path": "LICENSE"
+  },
+  "dimillian/skills/05ba982bfeb0d77d3c97d4542b0ee15034d05f84/LICENSE": {
+   "repo": "dimillian/skills",
+   "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+   "path": "LICENSE"
+  },
+  "dimillian/skills/2bf48d74260dedf1ea24cbef9c779d70e22184c8/LICENSE": {
+   "repo": "dimillian/skills",
+   "commit": "2bf48d74260dedf1ea24cbef9c779d70e22184c8",
+   "path": "LICENSE"
+  },
+  "dklymentiev/mesh-memory/e869858de49eb425b11c60b1e210dc2de2409559/LICENSE": {
+   "repo": "dklymentiev/mesh-memory",
+   "commit": "e869858de49eb425b11c60b1e210dc2de2409559",
+   "path": "LICENSE"
+  },
+  "elementalsouls/Claude-BugHunter/main/LICENSE": {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "commit": "09c9e52071ce32380b81dbacc534b80b51c50fec",
+   "path": "LICENSE"
+  },
+  "elevenyellow/openrouter-vs-jarbird-live/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/LICENSE": {
+   "repo": "elevenyellow/openrouter-vs-jarbird-live",
+   "commit": "597932cfff8a1a2e54f84f145035ee60ef3bd6e1",
+   "path": "LICENSE"
+  },
+  "eli-alvarado/us-watchlist-alerts/main/LICENSE": {
+   "repo": "eli-alvarado/us-watchlist-alerts",
+   "commit": "1b3a76a1b8dbf58e69b906b02a0996ebeb5bdd32",
+   "path": "LICENSE"
+  },
+  "emilkowalski/skills/a81dbca07f2217b7103e510c0f13f8d5b017afc9/LICENSE": {
+   "repo": "emilkowalski/skills",
+   "commit": "a81dbca07f2217b7103e510c0f13f8d5b017afc9",
+   "path": "LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/a2a-card-lint/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/a2a-card-lint/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/acp-feed-lint/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/acp-feed-lint/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/agent-storefront-lint/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/agent-storefront-lint/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/mcp-registry-lint/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/mcp-registry-lint/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/webmcp-lint/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/webmcp-lint/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/x402-bazaar-check/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/x402-bazaar-check/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/x402-cors-and-tags-check/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/x402-cors-and-tags-check/LICENSE"
+  },
+  "epistemedeus/x402-data-gateway-skills/1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a/actions/x402-wire-watch/LICENSE": {
+   "repo": "epistemedeus/x402-data-gateway-skills",
+   "commit": "1ba0c16ead06fa4b1686c1fe0a0a08e751bf734a",
+   "path": "actions/x402-wire-watch/LICENSE"
+  },
+  "ericgandrade/agentic-sdlc/645cff8f5da764e5d2d966c9a302a1727ada17bc/LICENSE": {
+   "repo": "ericgandrade/agentic-sdlc",
+   "commit": "645cff8f5da764e5d2d966c9a302a1727ada17bc",
+   "path": "LICENSE"
+  },
+  "estevecastells/awesome-copilot/9d96d33228f753cf26d7da5115598da2c19ad900/LICENSE": {
+   "repo": "estevecastells/awesome-copilot",
+   "commit": "9d96d33228f753cf26d7da5115598da2c19ad900",
+   "path": "LICENSE"
+  },
+  "f-o-x11/perq-skill/main/LICENSE": {
+   "repo": "f-o-x11/perq-skill",
+   "commit": "ba0a601d434e17659096ddc3c55cb4936cb9d9c0",
+   "path": "LICENSE"
+  },
+  "flyingsquirrel0419/squirrel-skill/main/LICENSE": {
+   "repo": "flyingsquirrel0419/squirrel-skill",
+   "commit": "a3a8b5ffce96c55b624dba9fee1ee3e9ecfb6e52",
+   "path": "LICENSE"
+  },
+  "folkkey/agent-commerce-compliance-skills/27069217450e256be36df1dc2b824ee4cd8bdde6/LICENSE": {
+   "repo": "folkkey/agent-commerce-compliance-skills",
+   "commit": "27069217450e256be36df1dc2b824ee4cd8bdde6",
+   "path": "LICENSE"
+  },
+  "founden-bot/peoplesearch-mcp/158d9edcf94a921c6a929dc7bd8b541fd30b445d/LICENSE": {
+   "repo": "founden-bot/peoplesearch-mcp",
+   "commit": "158d9edcf94a921c6a929dc7bd8b541fd30b445d",
+   "path": "LICENSE"
+  },
+  "gamedev-skills/awesome-gamedev-agent-skills/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE": {
+   "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+   "commit": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
+   "path": "LICENSE"
+  },
+  "getsentry/skills/360070a6ed7a7530ff1df26adb285807f4483ffa/LICENSE": {
+   "repo": "getsentry/skills",
+   "commit": "360070a6ed7a7530ff1df26adb285807f4483ffa",
+   "path": "LICENSE"
+  },
+  "getsentry/skills/d79895a764e63f88815589c9cccc32773f45ee3e/LICENSE": {
+   "repo": "getsentry/skills",
+   "commit": "d79895a764e63f88815589c9cccc32773f45ee3e",
+   "path": "LICENSE"
+  },
+  "getstir/stir-check/main/LICENSE": {
+   "repo": "getstir/stir-check",
+   "commit": "1f0f9809d871d30f496bcb2074c4b3bf1dfbd18c",
+   "path": "LICENSE"
+  },
+  "gmvdotdev/skills/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit/LICENSE": {
+   "repo": "gmvdotdev/skills",
+   "commit": "7fd55d7c2dc03301c85861f8b53422bdb12772e8",
+   "path": "sales-profit-health-audit/LICENSE"
+  },
+  "gomarble-ai/marketing-agent/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/LICENSE": {
+   "repo": "gomarble-ai/marketing-agent",
+   "commit": "3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd",
+   "path": "LICENSE"
+  },
+  "google-labs-code/stitch-skills/dbb6ff328ba3ed832b8505fcf18ed6789ac2b211/LICENSE": {
+   "repo": "google-labs-code/stitch-skills",
+   "commit": "dbb6ff328ba3ed832b8505fcf18ed6789ac2b211",
+   "path": "LICENSE"
+  },
+  "google/eng-practices/master/LICENSE": {
+   "repo": "google/eng-practices",
+   "commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
+   "path": "LICENSE"
+  },
+  "hangry-software/visual-diff-gate-lite/e0265f3f27aaad937319cdd2c903d4f56c448754/LICENSE": {
+   "repo": "hangry-software/visual-diff-gate-lite",
+   "commit": "e0265f3f27aaad937319cdd2c903d4f56c448754",
+   "path": "LICENSE"
+  },
+  "hermes-labs-ai/eval-coverage-check/87d13e40a43172bef7fdd0d0f0c1fabad12dd151/LICENSE": {
+   "repo": "hermes-labs-ai/eval-coverage-check",
+   "commit": "87d13e40a43172bef7fdd0d0f0c1fabad12dd151",
+   "path": "LICENSE"
+  },
+  "hermes-labs-ai/hermes-rubric/7e76838657e4bafe0d5b35928eb7ae85e3c0abc7/LICENSE": {
+   "repo": "hermes-labs-ai/hermes-rubric",
+   "commit": "7e76838657e4bafe0d5b35928eb7ae85e3c0abc7",
+   "path": "LICENSE"
+  },
+  "hermes-labs-ai/lintlang/c0cab00048220286858f227aaf4b13cc043f718b/LICENSE": {
+   "repo": "hermes-labs-ai/lintlang",
+   "commit": "c0cab00048220286858f227aaf4b13cc043f718b",
+   "path": "LICENSE"
+  },
+  "hermes-labs-ai/little-canary/07cf44a9ac28858169c4026b8d835e4106fdf44e/skills/little-canary/LICENSE": {
+   "repo": "hermes-labs-ai/little-canary",
+   "commit": "07cf44a9ac28858169c4026b8d835e4106fdf44e",
+   "path": "skills/little-canary/LICENSE"
+  },
+  "hqhq1025/skill-optimizer/b9ffd1513e84136b72e2b6f041dc1ebfd9e23a84/LICENSE": {
+   "repo": "hqhq1025/skill-optimizer",
+   "commit": "b9ffd1513e84136b72e2b6f041dc1ebfd9e23a84",
+   "path": "LICENSE"
+  },
+  "huggingface/skills/main/LICENSE": {
+   "repo": "huggingface/skills",
+   "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+   "path": "LICENSE"
+  },
+  "huyanxius/logo-to-stickers/main/LICENSE": {
+   "repo": "huyanxius/logo-to-stickers",
+   "commit": "55e48c3e4a8fa9e8d4da803da8af14056b1ec5d4",
+   "path": "LICENSE"
+  },
+  "hyhmrright/brooks-lint/main/LICENSE": {
+   "repo": "hyhmrright/brooks-lint",
+   "commit": "49d422a1190ffb245271be7661f6e19e64368588",
+   "path": "LICENSE"
+  },
+  "hyhmrright/logic-lens/main/LICENSE": {
+   "repo": "hyhmrright/logic-lens",
+   "commit": "0dd91c811f4d7d4f67ecaf20a25ff130f3093057",
+   "path": "LICENSE"
+  },
+  "hyper-elements/hyper-elements/main/LICENSE": {
+   "repo": "hyper-elements/hyper-elements",
+   "commit": "aba9323e5683a6eda9ec3c50b3f534210eab6f73",
+   "path": "LICENSE"
+  },
+  "iart-ai/freelance-motion-skills/fbee875e94fd2c8cbc499b7d259a1d228220516a/LICENSE": {
+   "repo": "iart-ai/freelance-motion-skills",
+   "commit": "fbee875e94fd2c8cbc499b7d259a1d228220516a",
+   "path": "LICENSE"
+  },
+  "iart-ai/javascript-animation-skills/096fc18e7db291ea4e00f124df5da370113156b6/LICENSE": {
+   "repo": "iart-ai/javascript-animation-skills",
+   "commit": "096fc18e7db291ea4e00f124df5da370113156b6",
+   "path": "LICENSE"
+  },
+  "iart-ai/motion-design-skills/1af52293e16d104cf95e2f56f8b13b73a1e5d476/LICENSE": {
+   "repo": "iart-ai/motion-design-skills",
+   "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476",
+   "path": "LICENSE"
+  },
+  "iart-ai/motion-skills/eaa73411fc299ef205c89ada88f0d74f018378d1/LICENSE": {
+   "repo": "iart-ai/motion-skills",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "path": "LICENSE"
+  },
+  "igamingsychov/watch-igaming/main/LICENSE": {
+   "repo": "igamingsychov/watch-igaming",
+   "commit": "274a7234d77f3bfc395fead311cc6f8abb688ea5",
+   "path": "LICENSE"
+  },
+  "iniesohidham/idea-to-blueprint/main/LICENSE": {
+   "repo": "iniesohidham/idea-to-blueprint",
+   "commit": "38cbec9a8611bc687a89fcc4eb90897a5a2655ae",
+   "path": "LICENSE"
+  },
+  "iradoweck/antigravity-awesome-skills/main/LICENSE": {
+   "repo": "iradoweck/antigravity-awesome-skills",
+   "commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+   "path": "LICENSE"
+  },
+  "jack-reson8/post-skill/main/LICENSE": {
+   "repo": "jack-reson8/post-skill",
+   "commit": "d0625ce50710285cdb37d543ea3689542dbb0941",
+   "path": "LICENSE"
+  },
+  "jack-reson8/pro-launch/main/LICENSE": {
+   "repo": "jack-reson8/pro-launch",
+   "commit": "660eae640f17e69b7ec314e07df05aab4ea9942e",
+   "path": "LICENSE"
+  },
+  "jack-reson8/pro-motion/main/LICENSE": {
+   "repo": "jack-reson8/pro-motion",
+   "commit": "7bac2ea489b7fdc9451e78527c5ef00adc104f46",
+   "path": "LICENSE"
+  },
+  "jack-reson8/renhua/main/LICENSE": {
+   "repo": "jack-reson8/renhua",
+   "commit": "da226b490b60cc0fa84ac0f5537707584b6cb3a0",
+   "path": "LICENSE"
+  },
+  "jack-reson8/skill-skill/main/LICENSE": {
+   "repo": "jack-reson8/skill-skill",
+   "commit": "1ebec21ad3d02c10c29d5cf9de9c1b5dbbb8ac3f",
+   "path": "LICENSE"
+  },
+  "jackpas23/pitstop/c17085e46c0c09e6a458ec298e585ec43fadb20a/LICENSE": {
+   "repo": "jackpas23/pitstop",
+   "commit": "c17085e46c0c09e6a458ec298e585ec43fadb20a",
+   "path": "LICENSE"
+  },
+  "jeremy665/au-compliance-mcp/08db5cadf27fcb89bb0e199c4bfb9278863f48e8/LICENSE": {
+   "repo": "jeremy665/au-compliance-mcp",
+   "commit": "08db5cadf27fcb89bb0e199c4bfb9278863f48e8",
+   "path": "LICENSE"
+  },
+  "jgsystemsconsulting/jgs-se-knowledge-packs/fd228690a3dec8c040cee49cff0534bfaa965127/packs/requirements-writing/LICENSE": {
+   "repo": "jgsystemsconsulting/jgs-se-knowledge-packs",
+   "commit": "fd228690a3dec8c040cee49cff0534bfaa965127",
+   "path": "packs/requirements-writing/LICENSE"
+  },
+  "jiawood2006/hermes-skills/main/LICENSE": {
+   "repo": "jiawood2006/hermes-skills",
+   "commit": "8a39dc49a109a11d443a21bd895c6f11edd2cf67",
+   "path": "LICENSE"
+  },
+  "jonathimer/devmarketing-skills/main/LICENSE": {
+   "repo": "jonathimer/devmarketing-skills",
+   "commit": "500b44b53220292879223a807ce0d349aafe2537",
+   "path": "LICENSE"
+  },
+  "kotobuki09/instructree/v0.7.0/LICENSE": {
+   "repo": "kotobuki09/instructree",
+   "commit": "364dddc66badac13a284b79f0dc71f2b4362f6de",
+   "path": "LICENSE"
+  },
+  "laulauraluo/looks-good-to-ai/dcaceb55b1a7984d2e0f9a0f816b5e3521882b3a/LICENSE": {
+   "repo": "laulauraluo/looks-good-to-ai",
+   "commit": "dcaceb55b1a7984d2e0f9a0f816b5e3521882b3a",
+   "path": "LICENSE"
+  },
+  "leonxlnx/taste-skill/75dc4f0800180a04b2d097cd9b23b55bb42a362a/LICENSE": {
+   "repo": "leonxlnx/taste-skill",
+   "commit": "75dc4f0800180a04b2d097cd9b23b55bb42a362a",
+   "path": "LICENSE"
+  },
+  "lewiswigmore/agent-skills/1310460eb5161f7e449cfa5c62ab3ec815d5c198/skills/vscode-extension-guide-en/LICENSE.txt": {
+   "repo": "lewiswigmore/agent-skills",
+   "commit": "1310460eb5161f7e449cfa5c62ab3ec815d5c198",
+   "path": "skills/vscode-extension-guide-en/LICENSE.txt"
+  },
+  "luoyuctl/agenttrace/master/LICENSE": {
+   "repo": "luoyuctl/agenttrace",
+   "commit": "6cf0d8d46e73552508a38bc2686dc33194af816c",
+   "path": "LICENSE"
+  },
+  "mailtrap/mailtrap-skills/13969f6c46e9c99a4f8d63957f522e2dc9d402a4/LICENSE": {
+   "repo": "mailtrap/mailtrap-skills",
+   "commit": "13969f6c46e9c99a4f8d63957f522e2dc9d402a4",
+   "path": "LICENSE"
+  },
+  "mariostosic0806/billing-watchdog/12532d04aebe916523cdc450c6eb4548520680b6/LICENSE": {
+   "repo": "mariostosic0806/billing-watchdog",
+   "commit": "12532d04aebe916523cdc450c6eb4548520680b6",
+   "path": "LICENSE"
+  },
+  "mattpocock/skills/main/LICENSE": {
+   "repo": "mattpocock/skills",
+   "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+   "path": "LICENSE"
+  },
+  "merabtinenadirb-png/no-free-work/main/LICENSE": {
+   "repo": "merabtinenadirb-png/no-free-work",
+   "commit": "53027ae169cbe36572d525c028a26d00c0da1e32",
+   "path": "LICENSE"
+  },
+  "metrox-eth/quit-sponsor/main/LICENSE": {
+   "repo": "metrox-eth/quit-sponsor",
+   "commit": "d270b7a94e22f43657a807f62d1e0c8572eeb704",
+   "path": "LICENSE"
+  },
+  "microsoft/skills/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE": {
+   "repo": "microsoft/skills",
+   "commit": "a1b318068e7066d459ab041d95402851a0d1dd4a",
+   "path": "LICENSE"
+  },
+  "mishanefedov/skill-issue/main/LICENSE": {
+   "repo": "mishanefedov/skill-issue",
+   "commit": "949282fa8cfa22283806057f0277b01698839836",
+   "path": "LICENSE"
+  },
+  "mobbin/skills/main/LICENSE": {
+   "repo": "mobbin/skills",
+   "commit": "29833bd81a9d40dc35b95f5a591b4561787f040a",
+   "path": "LICENSE"
+  },
+  "mohamedalani/mimikflow-mcp/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/LICENSE": {
+   "repo": "mohamedalani/mimikflow-mcp",
+   "commit": "584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10",
+   "path": "LICENSE"
+  },
+  "monte-carlo-data/mc-agent-toolkit/930a745a6c1dff183a81986b35a00fa1aeebdaa7/LICENSE": {
+   "repo": "monte-carlo-data/mc-agent-toolkit",
+   "commit": "930a745a6c1dff183a81986b35a00fa1aeebdaa7",
+   "path": "LICENSE"
+  },
+  "motsell/compose-check/1105c094a9c107dcfdcc55bf6dd0729330001221/LICENSE": {
+   "repo": "motsell/compose-check",
+   "commit": "1105c094a9c107dcfdcc55bf6dd0729330001221",
+   "path": "LICENSE"
+  },
+  "mskadu/opencode-agent-skills/main/LICENSE": {
+   "repo": "mskadu/opencode-agent-skills",
+   "commit": "d99289d17ef1edc85e742d3203ee5eac386dd956",
+   "path": "LICENSE"
+  },
+  "multica-ai/andrej-karpathy-skills/main/skills/karpathy-guidelines/SKILL.md": {
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+   "path": "skills/karpathy-guidelines/SKILL.md"
+  },
+  "muratcankoylan/agent-skills-for-context-engineering/1bda9bd46e28d344dc260f476258423e7c06ccf3/LICENSE": {
+   "repo": "muratcankoylan/agent-skills-for-context-engineering",
+   "commit": "1bda9bd46e28d344dc260f476258423e7c06ccf3",
+   "path": "LICENSE"
+  },
+  "muratcankoylan/agent-skills-for-context-engineering/be637bc39f1b1ffeaf91e9981bc884084a01aa6b/LICENSE": {
+   "repo": "muratcankoylan/agent-skills-for-context-engineering",
+   "commit": "be637bc39f1b1ffeaf91e9981bc884084a01aa6b",
+   "path": "LICENSE"
+  },
+  "mycelos-ai/bumblebee-skill/main/LICENSE": {
+   "repo": "mycelos-ai/bumblebee-skill",
+   "commit": "acca2bd5e207da99437e16bf04b35d19eb5b2392",
+   "path": "LICENSE"
+  },
+  "neutral-Stage/gmail-mcp-server/2b695cd107fc61ea967035ca5f8542c7df1ff063/LICENSE": {
+   "repo": "neutral-Stage/gmail-mcp-server",
+   "commit": "2b695cd107fc61ea967035ca5f8542c7df1ff063",
+   "path": "LICENSE"
+  },
+  "neutral-Stage/gmail-mcp-server/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/LICENSE": {
+   "repo": "neutral-Stage/gmail-mcp-server",
+   "commit": "90ea90311da2d5c4ca68ee511f65bfe6e1de60e0",
+   "path": "LICENSE"
+  },
+  "neutral-Stage/gmail-mcp-server/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/LICENSE": {
+   "repo": "neutral-Stage/gmail-mcp-server",
+   "commit": "ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281",
+   "path": "LICENSE"
+  },
+  "nowork-studio/NotFair/main/LICENSE": {
+   "repo": "nowork-studio/NotFair",
+   "commit": "9a489f5120dc3f69cde9d2b2c9e5ce9ed1dc4190",
+   "path": "LICENSE"
+  },
+  "opvia/gxp-agent-skills/679c82e8f7944d23941892ca051483c52f0db725/LICENSE": {
+   "repo": "opvia/gxp-agent-skills",
+   "commit": "679c82e8f7944d23941892ca051483c52f0db725",
+   "path": "LICENSE"
+  },
+  "opvia/gxp-agent-skills/92235558ad64555d774d2fc77086982229d83c8e/LICENSE": {
+   "repo": "opvia/gxp-agent-skills",
+   "commit": "92235558ad64555d774d2fc77086982229d83c8e",
+   "path": "LICENSE"
+  },
+  "ozko00/setsuzei/489450c7b8ee8752c11523f87dbae82b2a8a2252/LICENSE": {
+   "repo": "ozko00/setsuzei",
+   "commit": "489450c7b8ee8752c11523f87dbae82b2a8a2252",
+   "path": "LICENSE"
+  },
+  "paperandbeyond23-gif/restosignals-mcp/main/LICENSE": {
+   "repo": "paperandbeyond23-gif/restosignals-mcp",
+   "commit": "326b5facc6b51444739593e6bbed37f9c1f81a20",
+   "path": "LICENSE"
+  },
+  "phuryn/product-engineering/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md": {
+   "repo": "phuryn/product-engineering",
+   "commit": "8ebb50bb1b28dc9e8bc669199493e6020b808cc6",
+   "path": "LICENSE.md"
+  },
+  "playbooktv/rayden-ui-design-skill/61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199/LICENSE": {
+   "repo": "playbooktv/rayden-ui-design-skill",
+   "commit": "61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199",
+   "path": "LICENSE"
+  },
+  "prateeks367/voicemoat-skills/7623a3effbee426554e8c5df55e77f3479fd0ec0/LICENSE": {
+   "repo": "prateeks367/voicemoat-skills",
+   "commit": "7623a3effbee426554e8c5df55e77f3479fd0ec0",
+   "path": "LICENSE"
+  },
+  "provencher/codex-skills/8aa6c42b73781c905c55f8a1253a18127079ac21/LICENSE": {
+   "repo": "provencher/codex-skills",
+   "commit": "8aa6c42b73781c905c55f8a1253a18127079ac21",
+   "path": "LICENSE"
+  },
+  "rainmanjam/poka-yoke/v0.1.2/LICENSE": {
+   "repo": "rainmanjam/poka-yoke",
+   "commit": "86d024c59f6d707a0d3daef53126c36c0b664f20",
+   "path": "LICENSE"
+  },
+  "raintree-technology/hig-doctor/16fcffa2e8c1c41346a004fae0f7765c96bb7be1/LICENSE": {
+   "repo": "raintree-technology/hig-doctor",
+   "commit": "16fcffa2e8c1c41346a004fae0f7765c96bb7be1",
+   "path": "LICENSE"
+  },
+  "rider159159/multi-layer-seo-governance/137cec9fb14769786b713066e773b25fcc8434bd/LICENSE": {
+   "repo": "rider159159/multi-layer-seo-governance",
+   "commit": "137cec9fb14769786b713066e773b25fcc8434bd",
+   "path": "LICENSE"
+  },
+  "rmyndharis/antigravity-skills/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE": {
+   "repo": "rmyndharis/antigravity-skills",
+   "commit": "a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf",
+   "path": "LICENSE"
+  },
+  "rrrrrremy/partspec-mcp/4503ce68102fe214cdcc267b4d4e42e1fa4032a9/LICENSE": {
+   "repo": "rrrrrremy/partspec-mcp",
+   "commit": "4503ce68102fe214cdcc267b4d4e42e1fa4032a9",
+   "path": "LICENSE"
+  },
+  "sandbaseai/awesome-workbuddy/main/LICENSE": {
+   "repo": "sandbaseai/awesome-workbuddy",
+   "commit": "fba16cc179f2c769f000ced28140d8d2b71b9fa7",
+   "path": "LICENSE"
+  },
+  "sandbaseai/sandbase-skills/fc25b2ed4548b1bb91621661e82d07d4bbd285a1/LICENSE": {
+   "repo": "sandbaseai/sandbase-skills",
+   "commit": "fc25b2ed4548b1bb91621661e82d07d4bbd285a1",
+   "path": "LICENSE"
+  },
+  "saudademjj/luopan/main/LICENSE": {
+   "repo": "saudademjj/luopan",
+   "commit": "69d93c8acadf511809be018e3a59543e08eea523",
+   "path": "LICENSE"
+  },
+  "seankwon816/givagent-mcp/74a545551d9f5545e7965d5a9d81f74cd1abf542/LICENSE": {
+   "repo": "seankwon816/givagent-mcp",
+   "commit": "74a545551d9f5545e7965d5a9d81f74cd1abf542",
+   "path": "LICENSE"
+  },
+  "sergebulaev/linkedin-skills/main/LICENSE": {
+   "repo": "sergebulaev/linkedin-skills",
+   "commit": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+   "path": "LICENSE"
+  },
+  "sfxmint/sfxmint-mcp/master/LICENSE": {
+   "repo": "sfxmint/sfxmint-mcp",
+   "commit": "a820346231b664c8f0f314238ba60958a183e72f",
+   "path": "LICENSE"
+  },
+  "shadcn-ui/ui/554a1a69a70e16662b71dc792e2264270d893310/LICENSE.md": {
+   "repo": "shadcn-ui/ui",
+   "commit": "554a1a69a70e16662b71dc792e2264270d893310",
+   "path": "LICENSE.md"
+  },
+  "shadowpr0/beautiful_prose/bf44efb7f9706f8f563af3b6913a3784c7c52a12/SKILL.md": {
+   "repo": "shadowpr0/beautiful_prose",
+   "commit": "bf44efb7f9706f8f563af3b6913a3784c7c52a12",
+   "path": "SKILL.md"
+  },
+  "shadowpr0/security-bluebook-builder/bbf77219c997f3b9ab19ee434e81d36f7ebb1953/SKILL.md": {
+   "repo": "shadowpr0/security-bluebook-builder",
+   "commit": "bbf77219c997f3b9ab19ee434e81d36f7ebb1953",
+   "path": "SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/doc2math/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/doc2math/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/internal-comms-anthropic/LICENSE.txt": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/internal-comms-anthropic/LICENSE.txt"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/internal-comms-community/LICENSE.txt": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/internal-comms-community/LICENSE.txt"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/moatmri/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/moatmri/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/multi-agent-architect/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/multi-agent-architect/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/yield-intelligence/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0073bb0b8bba49157c2a20bf6461aea3c4ca16b9",
+   "path": "skills/yield-intelligence/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/01731166b519a1b99ee355150e58612071344e58/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "01731166b519a1b99ee355150e58612071344e58",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/03be34ae9e08822f6ba5b3df3daf4198945129b0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "03be34ae9e08822f6ba5b3df3daf4198945129b0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/06ed188143e36eedde2d711f2fc0860a8e3a4ae7/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "06ed188143e36eedde2d711f2fc0860a8e3a4ae7",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/0757a9cc59728deb75185fad40f58e45a030872c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0757a9cc59728deb75185fad40f58e45a030872c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/07958089c9ab237736d92458d95bbb8870a1cc0d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "07958089c9ab237736d92458d95bbb8870a1cc0d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0a61fdbd4b1aca2fa495e67ca9acdb8a4f649426/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0a61fdbd4b1aca2fa495e67ca9acdb8a4f649426",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0c77d237939a102bb3e2f35cc37254b55588fffe/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0c77d237939a102bb3e2f35cc37254b55588fffe",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0c9287929b7570f2abf21a6aa4da5b3ba8652920/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0c9287929b7570f2abf21a6aa4da5b3ba8652920",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0ce13c103d6d520beba6651806da77b9e1d8fe89/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0ce13c103d6d520beba6651806da77b9e1d8fe89",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0e16841fb6f7d29568db44fa4455d628a0e3ca63/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0e16841fb6f7d29568db44fa4455d628a0e3ca63",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/0efd5d7b4e2b2ec966ec4010729c74ab3a2c64ff/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0efd5d7b4e2b2ec966ec4010729c74ab3a2c64ff",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/0f3fc695595faae4fcb8ef9d769da9fd040c741c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "0f3fc695595faae4fcb8ef9d769da9fd040c741c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/10ee2c299dfa46d0d9cccbe928d3e0073a80a8b6/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "10ee2c299dfa46d0d9cccbe928d3e0073a80a8b6",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/159c0a962affcafa32dbaa422af1a1d9d2b3243d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "159c0a962affcafa32dbaa422af1a1d9d2b3243d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/15bd773b039243443808eb295eaa7ae6ba2e0215/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "15bd773b039243443808eb295eaa7ae6ba2e0215",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "171a5ce2a2ec2735e88191933182902bf31367bd",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/177869f0f476325c7e4da7b6a0ed60fbe0ec4782/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "177869f0f476325c7e4da7b6a0ed60fbe0ec4782",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1a60d58ba00ce1d6829d17b68c014f53c03ee361/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1a60d58ba00ce1d6829d17b68c014f53c03ee361",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/1a76560931c39d1157846e66782485917141ead9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1a76560931c39d1157846e66782485917141ead9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1b079334d09269cdc3f2d284dc7c7bf06f85fb27/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1b079334d09269cdc3f2d284dc7c7bf06f85fb27",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1bd58ddfe21f8a2f716146e23c5f02e7172561a9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1bd58ddfe21f8a2f716146e23c5f02e7172561a9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1f68c30869aeb1fdcc9ab6583af9053240219052/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1f68c30869aeb1fdcc9ab6583af9053240219052",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/1f9d51f99f2aaa492d5872aa5607f123e63f9e35/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "1f9d51f99f2aaa492d5872aa5607f123e63f9e35",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/2247db8930e296d7e86c52819922f847ded61e2a/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2247db8930e296d7e86c52819922f847ded61e2a",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/22eba23ca79a8932ccedcc4ef4cc5ba732c2dd8e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "22eba23ca79a8932ccedcc4ef4cc5ba732c2dd8e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/231a8f608adf775be501bd34e636d2dafae817cd/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "231a8f608adf775be501bd34e636d2dafae817cd",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/23b90ff83f8712994c95078fab2022dee8bfdcc8/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "23b90ff83f8712994c95078fab2022dee8bfdcc8",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/252674ad6704a7b8976fa1eeae3d7622087a4b7a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "252674ad6704a7b8976fa1eeae3d7622087a4b7a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2533547eb0ea1f4f3bfee0489a50b406245c81b0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2533547eb0ea1f4f3bfee0489a50b406245c81b0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/carrier-relationship-management/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/carrier-relationship-management/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/customs-trade-compliance/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/customs-trade-compliance/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/energy-procurement/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/energy-procurement/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/inventory-demand-planning/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/inventory-demand-planning/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/production-scheduling/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/production-scheduling/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/returns-reverse-logistics/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2534c2207a40758aa6f01ddcf57760bc1bb43102",
+   "path": "skills/returns-reverse-logistics/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/25be665065957e48441b0602666b18849fc02b00/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "25be665065957e48441b0602666b18849fc02b00",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2697af57c1f486eb404f4bf402e4372ad75a743a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2697af57c1f486eb404f4bf402e4372ad75a743a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/271ebfd70cefe56218ea43bff57a4635dc381af0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "271ebfd70cefe56218ea43bff57a4635dc381af0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/296cdd6523a87f9572402ee85920dfa0da003750/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "296cdd6523a87f9572402ee85920dfa0da003750",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2a8b1121919ce111f31413fbcf5f0eef6b4882ff/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2a8b1121919ce111f31413fbcf5f0eef6b4882ff",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2af7b55e67b67548b1abe534dd51040211aae0d0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2af7b55e67b67548b1abe534dd51040211aae0d0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2af8382e9c3e222357222fbbabc26c4959e21082/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2af8382e9c3e222357222fbbabc26c4959e21082",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2b0707b1a7d54364f5bd67f1dc61f4c20154bd3e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2b0707b1a7d54364f5bd67f1dc61f4c20154bd3e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2d5eec9847f9c5f1f8e8dfa36a2529036c53f8f9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2d5eec9847f9c5f1f8e8dfa36a2529036c53f8f9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2d650025b49ca417566d7a00f654ac2b04bda9a5/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2d650025b49ca417566d7a00f654ac2b04bda9a5",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2edab04506b86e982a4f4d5ce1e3b49342d8a8eb/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2edab04506b86e982a4f4d5ce1e3b49342d8a8eb",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2ef3e5b6ceef13f07b66a56c2599f9da1bf2cfc4/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2ef3e5b6ceef13f07b66a56c2599f9da1bf2cfc4",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/2f6fdf826903c61c5a7187191326afff3abde60f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2f6fdf826903c61c5a7187191326afff3abde60f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/2f880d829aeef9f1ee3e04873a61852a4a3ad77c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "2f880d829aeef9f1ee3e04873a61852a4a3ad77c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/311c7b21db2fad4203e03774eb539af23f0f4759/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "311c7b21db2fad4203e03774eb539af23f0f4759",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/327921614f7cbab11804c115580e0c4666054c91/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "327921614f7cbab11804c115580e0c4666054c91",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/35fe2bfecb87df3dcc1ee4f88f280377883be8a4/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "35fe2bfecb87df3dcc1ee4f88f280377883be8a4",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/367ee799e3e7bcebbf4fb67f4a85d702b46dff2f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "367ee799e3e7bcebbf4fb67f4a85d702b46dff2f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/38a8e4cc458996b640047770f522643399bed797/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "38a8e4cc458996b640047770f522643399bed797",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/391d6a3b1c3af3f6ec77ba18f22500ffc7f51049/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "391d6a3b1c3af3f6ec77ba18f22500ffc7f51049",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3a1467f63272cfe943f8945a4e71821192cb9674/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3a1467f63272cfe943f8945a4e71821192cb9674",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3a9897e48e52cfe6f9871d8ff67c570f3d9eab6c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3a9897e48e52cfe6f9871d8ff67c570f3d9eab6c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3aa277894fc91624250a1fddca3d8e1c521c3c53/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3aa277894fc91624250a1fddca3d8e1c521c3c53",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3aeee7fc55ac7b177a5a5e383b07c8bb9a54ffc0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3aeee7fc55ac7b177a5a5e383b07c8bb9a54ffc0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3c3d8d3c482b08f0f412a58aadf3f90aa9554998/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3c3d8d3c482b08f0f412a58aadf3f90aa9554998",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3df2cec72754cb8a86bc5a11eefea4f7158bafba/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3df2cec72754cb8a86bc5a11eefea4f7158bafba",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/3e0c2fc3f28289943f8086358d1526a6f8d6511b/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3e0c2fc3f28289943f8086358d1526a6f8d6511b",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/3e46a495c942249808baf67a96c47401fc979ecc/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3e46a495c942249808baf67a96c47401fc979ecc",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/3e5eaf655e95afe6cba3e0907ada4e35d319f8db/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3e5eaf655e95afe6cba3e0907ada4e35d319f8db",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/3ee243d71ceb0e61a48abb1c2ff0f3c02ba280d6/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3ee243d71ceb0e61a48abb1c2ff0f3c02ba280d6",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/3ee3c8170ce99a810f806f4b672f14e081733dc9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "3ee3c8170ce99a810f806f4b672f14e081733dc9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/40fbfdaebbcdbf1e51c2c9d01eb65f6c268d3fce/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "40fbfdaebbcdbf1e51c2c9d01eb65f6c268d3fce",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/444980daee47b96633d39c8ac5e92dc6ff26789d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "444980daee47b96633d39c8ac5e92dc6ff26789d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/449fd62bdd494a7b48e925fa0a4908892dbe53ec/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "449fd62bdd494a7b48e925fa0a4908892dbe53ec",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/49356cccb04619c5f98acf1de7ac9acdf477f48e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "49356cccb04619c5f98acf1de7ac9acdf477f48e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/49cf8e2f0c98f1d4a64bca65a3ff8140968caf70/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "49cf8e2f0c98f1d4a64bca65a3ff8140968caf70",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/4a18f3907d0965a0fd71a9352be01a0bc6b0bc35/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "4a18f3907d0965a0fd71a9352be01a0bc6b0bc35",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/4ba381123502991af622adb53f2360773e85e1c4/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "4ba381123502991af622adb53f2360773e85e1c4",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/4c928aef109485c9312339490e61ab2da4d42285/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "4c928aef109485c9312339490e61ab2da4d42285",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/4d1bba141bd1fb612479dfe22ef104b8a6862696/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "4d1bba141bd1fb612479dfe22ef104b8a6862696",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/52c8d00a804c81c837c6f569df043586a58a7ab5/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "52c8d00a804c81c837c6f569df043586a58a7ab5",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/53ebf3533c500cbddb72766f91a7a4f38c1257e4/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "53ebf3533c500cbddb72766f91a7a4f38c1257e4",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/5565c8d7c91cd253df483d42714e28a5cab3f3fb/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5565c8d7c91cd253df483d42714e28a5cab3f3fb",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/563001b22ba64c8f3bdea29a5b41308388dd029e/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "563001b22ba64c8f3bdea29a5b41308388dd029e",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/56df37120c8d7e45e60eabe30f80818f92cef626/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "56df37120c8d7e45e60eabe30f80818f92cef626",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/580452e4b4205b5fb612202b74b07fc2827cebd9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "580452e4b4205b5fb612202b74b07fc2827cebd9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/59c37cc351882eedf12aa0e6a636368439c9b761/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "59c37cc351882eedf12aa0e6a636368439c9b761",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/59da6ecaac32dbfdf8c89b178252841344e90420/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "59da6ecaac32dbfdf8c89b178252841344e90420",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/5ac9d8b9b72d60884a52d208ced94a6e352ce89b/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5ac9d8b9b72d60884a52d208ced94a6e352ce89b",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/5c85082b3f747a2eaf4767b3cc9ae523e6718c02/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5c85082b3f747a2eaf4767b3cc9ae523e6718c02",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/5cd6961a0d10242538555d9944b99ff82e8f161d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5cd6961a0d10242538555d9944b99ff82e8f161d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/5d01094479d0d85e0365e246f1895a7d6f01cf1c/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5d01094479d0d85e0365e246f1895a7d6f01cf1c",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/5d148d560e1432ec6438f9fba1f146e65431511e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5d148d560e1432ec6438f9fba1f146e65431511e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/5e2576fe813d68e492c53034889d00022c74f3e1/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "5e2576fe813d68e492c53034889d00022c74f3e1",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/602bd61852a197337b37cb530d50828f8e8f6aa9/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "602bd61852a197337b37cb530d50828f8e8f6aa9",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/61ba6d689f974145771955b6bcbba2104afd9d8a/skills/openclaw-github-repo-commander/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "61ba6d689f974145771955b6bcbba2104afd9d8a",
+   "path": "skills/openclaw-github-repo-commander/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/61ec71c5c7b9b9eaa12504452deda8da8677ba48/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "61ec71c5c7b9b9eaa12504452deda8da8677ba48",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/64060cf56648d8acfa43c601de0b6e0a8bc38802/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "64060cf56648d8acfa43c601de0b6e0a8bc38802",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/64ae29ace030d52aa28bfaa084e7e638e06f8f3c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "64ae29ace030d52aa28bfaa084e7e638e06f8f3c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/64fbe0a5b553bdcb0fcdff3367f1749373d0587b/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "64fbe0a5b553bdcb0fcdff3367f1749373d0587b",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/666abd8ec7ffaa1daedf1f479048b43b070fcb47/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "666abd8ec7ffaa1daedf1f479048b43b070fcb47",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/66b7acb4dce0b3dfa532e8ebadd1a4917b527ddb/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "66b7acb4dce0b3dfa532e8ebadd1a4917b527ddb",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/6767edf7cfb12fb705fd4164d10167ae2ee26ba1/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6767edf7cfb12fb705fd4164d10167ae2ee26ba1",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/67afd435bd1c058838739a95ea31af4deabc7e6e/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "67afd435bd1c058838739a95ea31af4deabc7e6e",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/680176d8f9cf47178fe90b512460566cb3850980/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "680176d8f9cf47178fe90b512460566cb3850980",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/68b3b4a8bbc6f56bd6c3fe34b06f2e4094302d65/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "68b3b4a8bbc6f56bd6c3fe34b06f2e4094302d65",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/6a1a33247b4915ee3dee12beba648536c99e4ea4/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6a1a33247b4915ee3dee12beba648536c99e4ea4",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/6b2f69b9d7d58ac01d01566b3f3ff768b8a3fe67/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6b2f69b9d7d58ac01d01566b3f3ff768b8a3fe67",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/6b7701823a2d8fc0faa3e4126d6226ceb9d212ce/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6b7701823a2d8fc0faa3e4126d6226ceb9d212ce",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/6d9d2dda3b352ac042b48e54e6366dc1dd51dbdf/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6d9d2dda3b352ac042b48e54e6366dc1dd51dbdf",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/6dd1307be6462397eff16f34aeff282eac93cbc3/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "6dd1307be6462397eff16f34aeff282eac93cbc3",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/72510dd825f1fcfa9bd153f243708ea998312fec/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "72510dd825f1fcfa9bd153f243708ea998312fec",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/72e2f5476d3a229ad13601d868af45eac0592e1c/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/72fbbfeaca44b47c76f68b28ea84076070429998/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "72fbbfeaca44b47c76f68b28ea84076070429998",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/736812037e93f0671ac89af596f2ddd47f710065/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "736812037e93f0671ac89af596f2ddd47f710065",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/737f4c71b2b27d0b546d53a34e14db3372c1a382/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "737f4c71b2b27d0b546d53a34e14db3372c1a382",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/750960d2df722c9a7955bdedad1f3db4df8a109e/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "750960d2df722c9a7955bdedad1f3db4df8a109e",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/760ea6601755d6fdf18b3950f1d2109144a9d8de/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "760ea6601755d6fdf18b3950f1d2109144a9d8de",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/77737fe72d59756bb96ce0345e69a23f96074030/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "77737fe72d59756bb96ce0345e69a23f96074030",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/7896e0bf7180558ee1832c544e2f986cb332beb0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7896e0bf7180558ee1832c544e2f986cb332beb0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/797839cdd480fab0e2c999f362e4ea00ae4b1b76/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "797839cdd480fab0e2c999f362e4ea00ae4b1b76",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/797bf03dd10281ce3db102fa249e9218cf61cfaa/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "797bf03dd10281ce3db102fa249e9218cf61cfaa",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/7c30e0cc313ccbdb542b4e58814c4dc5cb074175/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7c30e0cc313ccbdb542b4e58814c4dc5cb074175",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/7c4c20b986a41866ff0399e69c43a03cb74485e2/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7c4c20b986a41866ff0399e69c43a03cb74485e2",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/7c4c894a48654ecdc6a43fff17f6e9069ed4c2d2/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7c4c894a48654ecdc6a43fff17f6e9069ed4c2d2",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/7c711cbb3d6752c2299eecf382ba19b781f27619/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7c711cbb3d6752c2299eecf382ba19b781f27619",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/7cb7c28153a6fa50afc9e8214f00972e543e13a8/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7cb7c28153a6fa50afc9e8214f00972e543e13a8",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/7dee764d57569d0e9329e39a46c5763165549ef9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "7dee764d57569d0e9329e39a46c5763165549ef9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8045e613dd0eb4fcad17f430cb348ce93e27fae9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8045e613dd0eb4fcad17f430cb348ce93e27fae9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/820846f47efcf9fb2173444e1615df2f9ec4202d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "820846f47efcf9fb2173444e1615df2f9ec4202d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/82343fa5079afe39cab100c954ffb7e730494e3a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "82343fa5079afe39cab100c954ffb7e730494e3a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/825984543274c8d375606e0fd7ad783db9c288dd/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "825984543274c8d375606e0fd7ad783db9c288dd",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/84c36e93f7bd3a185a3a7ee7c0c2479fe486231e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "84c36e93f7bd3a185a3a7ee7c0c2479fe486231e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/85ba7c420a0c437e3dbc701ed2e2a4f941a5b782/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "85ba7c420a0c437e3dbc701ed2e2a4f941a5b782",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/85f26eb18634cc32245de8332fc71aadbd76d659/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "85f26eb18634cc32245de8332fc71aadbd76d659",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "879c4f2a7fa1fedccafe15409668235f516fc361",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/87b76a6084fa1f194041f2bf931451a248c8a662/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/884d6ecff50a2999d9d3a5223b3a5ae64ae4b275/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "884d6ecff50a2999d9d3a5223b3a5ae64ae4b275",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/889821562cec6aeb9cc8d6449d749d8ec60be00f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "889821562cec6aeb9cc8d6449d749d8ec60be00f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8a10fded61e25f5f59048a6105e5edc463cc04ff/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8a10fded61e25f5f59048a6105e5edc463cc04ff",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8acd8d587e93b5df8713ad45f3d8535a9d269ae3/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8acd8d587e93b5df8713ad45f3d8535a9d269ae3",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8ceef051c68554766b135d7d51675f033f203bd3/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8ceef051c68554766b135d7d51675f033f203bd3",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8fd48e718e38d26d66ff75e6f5dcaefb2bd44e78/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8fd48e718e38d26d66ff75e6f5dcaefb2bd44e78",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "8feb46896fd72691fa98dad12c08e879b10e8697",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/92dd75a28ea020eb5586bf6c1ca0e76d7974e464/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "92dd75a28ea020eb5586bf6c1ca0e76d7974e464",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/94d66a204c8903f14165b04921f9e4ec196ab58f/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "94d66a204c8903f14165b04921f9e4ec196ab58f",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/953f92a7f4b41bda97b57f954bd885c8028c3dff/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "953f92a7f4b41bda97b57f954bd885c8028c3dff",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/976e95fbb9db8fac59fb4e8801e8c2cb5b4d479b/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "976e95fbb9db8fac59fb4e8801e8c2cb5b4d479b",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/979f366ec93ef9262e0b838b5b14fe8a25799842/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "979f366ec93ef9262e0b838b5b14fe8a25799842",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/97b33a213b3576c0770570346795045d44972356/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "97b33a213b3576c0770570346795045d44972356",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/97d7231914be945dccf2d55531789a312ef0e231/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "97d7231914be945dccf2d55531789a312ef0e231",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/9a247de5d8b78ca645f08dc971f5ff1ac7922045/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9a247de5d8b78ca645f08dc971f5ff1ac7922045",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/9a45122b77b84d6bf125fbe89dbcdba2b7dfbfad/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9a45122b77b84d6bf125fbe89dbcdba2b7dfbfad",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/9aaf2714ea978bacb6b592101879c4a9b28be5ba/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9aaf2714ea978bacb6b592101879c4a9b28be5ba",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/9d741b6b2fcf0b00de79f682b93559978b84d0ae/skills/agentfolio/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9d741b6b2fcf0b00de79f682b93559978b84d0ae",
+   "path": "skills/agentfolio/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/9dfc920de56fc128be749bd1c0e5786b454d2534/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9dfc920de56fc128be749bd1c0e5786b454d2534",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/9f704fe7240c7f21037b3155493d3e0f21f50bc4/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9f704fe7240c7f21037b3155493d3e0f21f50bc4",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/9fc8d1450688daaa29d2f8bb8aa1aa2f181c10cf/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "9fc8d1450688daaa29d2f8bb8aa1aa2f181c10cf",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/a08dbbc425c71d9676f162d1a7e18b426c1659b9/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "a08dbbc425c71d9676f162d1a7e18b426c1659b9",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/a27a11a6aa5f14437d2417364fe9c8b0db4082c1/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "a27a11a6aa5f14437d2417364fe9c8b0db4082c1",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/a5b38cfb65da4c1155033adeb2a576133950171f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "a5b38cfb65da4c1155033adeb2a576133950171f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/a85086f2f0b38793e36d5881d1433c8ec9d6f98e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "a85086f2f0b38793e36d5881d1433c8ec9d6f98e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/aaa82fa5b7e589fd53b0858b87225560014acc13/skills/chrome-extension-developer/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "aaa82fa5b7e589fd53b0858b87225560014acc13",
+   "path": "skills/chrome-extension-developer/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/aaa82fa5b7e589fd53b0858b87225560014acc13/skills/cloudflare-workers-expert/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "aaa82fa5b7e589fd53b0858b87225560014acc13",
+   "path": "skills/cloudflare-workers-expert/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/aae9646e6803eb77e1238590ef32f356d4355d81/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "aae9646e6803eb77e1238590ef32f356d4355d81",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/ae306ce0154ade9a361d5077362d85245a5afbcb/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ae306ce0154ade9a361d5077362d85245a5afbcb",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/ae3d038711182b5f81b7f6b1588be38a6aa6b12e/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ae3d038711182b5f81b7f6b1588be38a6aa6b12e",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/ae753024b2e1f40229eb1895bf99c29924d43545/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ae753024b2e1f40229eb1895bf99c29924d43545",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/aefc0d9786f72f4038f64e9e139b335a7f41d2b8/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "aefc0d9786f72f4038f64e9e139b335a7f41d2b8",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b23efd46bb62b50d5864b0ea14c47d9c7b0a750d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b23efd46bb62b50d5864b0ea14c47d9c7b0a750d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b2aa003d5787c78738e37068da2ab33bf1e82ab2/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b2aa003d5787c78738e37068da2ab33bf1e82ab2",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/b2d1d7acd1304f12ccc7178bfec694b9d0cc40bf/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b2d1d7acd1304f12ccc7178bfec694b9d0cc40bf",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b3084a4a3338fb546f4e0e6bab8fa5f366eb9cb7/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b3084a4a3338fb546f4e0e6bab8fa5f366eb9cb7",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b509d02685dcfadbbc3be488f70e1642ed2ae623/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b509d02685dcfadbbc3be488f70e1642ed2ae623",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b82ccd72a971c4936e19a6f8216bd0b2c17d373f/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b82ccd72a971c4936e19a6f8216bd0b2c17d373f",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b8d33c1e0a1d669b1479b711e876ff65a377c557/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b8d33c1e0a1d669b1479b711e876ff65a377c557",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/b97a6b0eb5673a75e168c3112d70a082c6b2227e/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "b97a6b0eb5673a75e168c3112d70a082c6b2227e",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ba1f53c01b92748068f2e2a2d2fd2efaef817392",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/bc0fe89ebbe01aac07d158cfcb878cd864163054/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "bc0fe89ebbe01aac07d158cfcb878cd864163054",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/bca86196a5ec9820b91bce43391c89c20050f779/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "bca86196a5ec9820b91bce43391c89c20050f779",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/be8d2847341575172aaf5f42c91776325a595893/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "be8d2847341575172aaf5f42c91776325a595893",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/bfdc54c25275aaad2940ccb5aaf953475c3013fb/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "bfdc54c25275aaad2940ccb5aaf953475c3013fb",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c081431c35012cd5411d0f1c22faa83a4bb40a3a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c081431c35012cd5411d0f1c22faa83a4bb40a3a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/c0a9b7a36352ee498925c12cbd67af3a06d5f10c/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c0a9b7a36352ee498925c12cbd67af3a06d5f10c",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c249832dd04346a64bc97514e8e815e67283c4ed/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c249832dd04346a64bc97514e8e815e67283c4ed",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/c29f87c2a9643bb5f7dcdd0812eeac5ccce5a8b7/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c29f87c2a9643bb5f7dcdd0812eeac5ccce5a8b7",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c32d147bbb3d5e93bb61eed2009a3cecd40feb85/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c32d147bbb3d5e93bb61eed2009a3cecd40feb85",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/c44f0f6505b839097df76daf86a08bd482bdd41c/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c44f0f6505b839097df76daf86a08bd482bdd41c",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c5b133b9d2d7c0dcb5523821cbed0172b21d2d61/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c5b133b9d2d7c0dcb5523821cbed0172b21d2d61",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c66ecff720fb1e49a1ab8865cb3a3de56a7091dd/skills/windows-shell-reliability/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c66ecff720fb1e49a1ab8865cb3a3de56a7091dd",
+   "path": "skills/windows-shell-reliability/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/c6df6cee4c65632533e33316552e8425d9d7af6a/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c6df6cee4c65632533e33316552e8425d9d7af6a",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c718550334cc1650c4ed3671cf8a715e8c7b42bb/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c718550334cc1650c4ed3671cf8a715e8c7b42bb",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/c7c3940582eff1288064b16db952ec9e1d709139/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c7c3940582eff1288064b16db952ec9e1d709139",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/c97a13bc3929e4eab418eab381fface2fcbf7fb0/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "c97a13bc3929e4eab418eab381fface2fcbf7fb0",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/cb1458245392b8e6d68e0edd0176aa30a8b2ea70/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "cb1458245392b8e6d68e0edd0176aa30a8b2ea70",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/ce1d8a488187bc434a7cb2d3896a9eac60ac973d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ce1d8a488187bc434a7cb2d3896a9eac60ac973d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/cecc662d1acf8aa0c2e0d62d77539f38c4cd627e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "cecc662d1acf8aa0c2e0d62d77539f38c4cd627e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/cf154a555031e4a3e851afb731ff30899b45a334/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "cf154a555031e4a3e851afb731ff30899b45a334",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/cf8b63cd153358b03833aff0d1f038c67317f10c/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "cf8b63cd153358b03833aff0d1f038c67317f10c",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/cf8d66cbde7aa8cac59bddd4564d1ca2cafc5ccd/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "cf8d66cbde7aa8cac59bddd4564d1ca2cafc5ccd",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d0ec5852ab90387397316938d7f4e52fd66784f3/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d0ec5852ab90387397316938d7f4e52fd66784f3",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d1c7aecea6cc48d11c89c0164ad07f347ee5103a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d1c7aecea6cc48d11c89c0164ad07f347ee5103a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d23ba2d158f8b030040f95bab44119b46785cca7/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d23ba2d158f8b030040f95bab44119b46785cca7",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d2446ac9762f52828dd3608b1a48d83c71715f8b/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d2446ac9762f52828dd3608b1a48d83c71715f8b",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d2558336b90da2eee88ffda932a2b12de5195da8/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d2558336b90da2eee88ffda932a2b12de5195da8",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d349618a916594ef489d8e9e1707fbf260dde9ea/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d349618a916594ef489d8e9e1707fbf260dde9ea",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d45edcb674182d269b1189f86aa8334d628ef390/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d45edcb674182d269b1189f86aa8334d628ef390",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/d50704cd93fca9e5ebe38b03a526570979ac2d75/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d50704cd93fca9e5ebe38b03a526570979ac2d75",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d55554ef653e6a6aa7013c038fdd551cd7119635/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d55554ef653e6a6aa7013c038fdd551cd7119635",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d5a952726d05dab36dd2d0a7ee5301a67fc6a768/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d5a952726d05dab36dd2d0a7ee5301a67fc6a768",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d6c95b6d50000828ce2ec3b814b94a8413c6265e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d6c95b6d50000828ce2ec3b814b94a8413c6265e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/d7a71646fe19ea4e387e80dc367e6c782051116a/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d7a71646fe19ea4e387e80dc367e6c782051116a",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/d8ee68d619c87ca4fdfab1fe63659023eb1da3b9/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d8ee68d619c87ca4fdfab1fe63659023eb1da3b9",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/d8f67c250eb5e1ffb966511f3e4c794154c2f858/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "d8f67c250eb5e1ffb966511f3e4c794154c2f858",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/da0b68259322d512ca7da13aed9f1b2668c3ecd7/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "da0b68259322d512ca7da13aed9f1b2668c3ecd7",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/da874dc7aa28e0033c1a3460a9089a5b9c707129/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "da874dc7aa28e0033c1a3460a9089a5b9c707129",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/db1237944bc0d5f1486b70f2261949cd03b67ca3/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "db1237944bc0d5f1486b70f2261949cd03b67ca3",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/db98e123c173b3471d89d66a2c40e423e56e3a77/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "db98e123c173b3471d89d66a2c40e423e56e3a77",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/dbe12d45c62214ddc84761496244e8bff61e4699/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dbe12d45c62214ddc84761496244e8bff61e4699",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/dbe5e9eae73116e5206dcb42c62696091e24601a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dbe5e9eae73116e5206dcb42c62696091e24601a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/dc6f3c51e587bccada7bd5eebe33b4d3482482e1/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dc6f3c51e587bccada7bd5eebe33b4d3482482e1",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/fix-review/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dde0467e420523ac7225ebe25a85f95ee5f88d8a",
+   "path": "skills/fix-review/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/terraform-skill/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dde0467e420523ac7225ebe25a85f95ee5f88d8a",
+   "path": "skills/terraform-skill/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/de1eca737629196d29486e298be95f3a7bfd0a5b/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "de1eca737629196d29486e298be95f3a7bfd0a5b",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/dee7acce0658c35cb276154892700811affcfdb2/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dee7acce0658c35cb276154892700811affcfdb2",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/dee7b06c2c930998cb958d519f82288f9fbd7673/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "dee7b06c2c930998cb958d519f82288f9fbd7673",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/df0d54e6955d9de8d350f5dd3843cf4e55fae0a5/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "df0d54e6955d9de8d350f5dd3843cf4e55fae0a5",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/e0bcf882d89316b924ed2416dd42eb4b1099ea53/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e0bcf882d89316b924ed2416dd42eb4b1099ea53",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e0d04d99f5cbf3e39b83f4df9c23a5323fe4986b/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e0d04d99f5cbf3e39b83f4df9c23a5323fe4986b",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e1f32b2d5c1d201ece63f9b0f5ab9d1a74c513b6/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e1f32b2d5c1d201ece63f9b0f5ab9d1a74c513b6",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e286f8e35f57b2e7b8fd9c3f3ea5794fac981dfa/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e286f8e35f57b2e7b8fd9c3f3ea5794fac981dfa",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e2fbe01935b4db7534ec7e51ff0cdd2b0578d9ca/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e2fbe01935b4db7534ec7e51ff0cdd2b0578d9ca",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e44d300f624e8e399a786c0319823867d73cc6a0/skills/product-manager/SKILL.md": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e44d300f624e8e399a786c0319823867d73cc6a0",
+   "path": "skills/product-manager/SKILL.md"
+  },
+  "sickn33/agentic-awesome-skills/e4d89c13b78c16d4b384fb38ef88e1826cb74aba/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e4d89c13b78c16d4b384fb38ef88e1826cb74aba",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e6761845b12aeeacdbb7f615bc5b43f076136641/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e6761845b12aeeacdbb7f615bc5b43f076136641",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e7205636ca0512a82ea59d6075c47a7857d42f79/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e7205636ca0512a82ea59d6075c47a7857d42f79",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/e8d929c7975a9942ea24471f26d050d2a0cd7211/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e8d929c7975a9942ea24471f26d050d2a0cd7211",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/e9658095175cfbebaaa1c7aa1714f31a3a658854/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "e9658095175cfbebaaa1c7aa1714f31a3a658854",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/eafdde03bae325c123ac087f64d77ed8f57d76cb/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "eafdde03bae325c123ac087f64d77ed8f57d76cb",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/eb15c8ee2b7786bbe18c030d172242227c2fa043/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "eb15c8ee2b7786bbe18c030d172242227c2fa043",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/eca74e2a10dd785aa465fbdc730520f9b6aab87a/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "eca74e2a10dd785aa465fbdc730520f9b6aab87a",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/ed360b1b8b6a14cd48d90e96a9d7ffdcd3384947/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ed360b1b8b6a14cd48d90e96a9d7ffdcd3384947",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f358ad2c4dacfdcf54bee0dede7e3cddbe50c433/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f358ad2c4dacfdcf54bee0dede7e3cddbe50c433",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/f453efb7b6e8a72710767ba847b1788f0c01f79e/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f453efb7b6e8a72710767ba847b1788f0c01f79e",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f66c3e9e13135272f7a0a8def53f0ac712131576/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f66c3e9e13135272f7a0a8def53f0ac712131576",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/f730c58579aaf75ab46fd4bfbacc789c8a479799/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f730c58579aaf75ab46fd4bfbacc789c8a479799",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f786543b13a991e341b33f7a2b7361bcd122f4df/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f786543b13a991e341b33f7a2b7361bcd122f4df",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f8cd23305fa9428346f66c412d0b485348f7edfe/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f8cd23305fa9428346f66c412d0b485348f7edfe",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f8d9b97ed1caedb448e5f67bf1688b3c58bfb212/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f8d9b97ed1caedb448e5f67bf1688b3c58bfb212",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f9189e6e3315bc143f8d790a45e2bb612d6b1a9d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f9189e6e3315bc143f8d790a45e2bb612d6b1a9d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/f979aff81d64f1ed4114d10c0ee1ce37703b173d/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "f979aff81d64f1ed4114d10c0ee1ce37703b173d",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/fa2d4a9e26768e38e093a4b3caff0fb68ca385bd/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "fa2d4a9e26768e38e093a4b3caff0fb68ca385bd",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/fb55767bcfe36bea355d1b59956da72bbcab4082/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "fb55767bcfe36bea355d1b59956da72bbcab4082",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/fb957e068dab184397500299960d24d604a0e108/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "fb957e068dab184397500299960d24d604a0e108",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/fd8781564d84c5f0c38434b09f14c2b2c96f123c/LICENSE": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "fd8781564d84c5f0c38434b09f14c2b2c96f123c",
+   "path": "LICENSE"
+  },
+  "sickn33/agentic-awesome-skills/ff2314c136b7035a1d0988e0bf31a3a8440be0b8/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ff2314c136b7035a1d0988e0bf31a3a8440be0b8",
+   "path": "LICENSE-CONTENT"
+  },
+  "sickn33/agentic-awesome-skills/ff782b590231b3200dc8076a921aa500270faa37/LICENSE-CONTENT": {
+   "repo": "sickn33/agentic-awesome-skills",
+   "commit": "ff782b590231b3200dc8076a921aa500270faa37",
+   "path": "LICENSE-CONTENT"
+  },
+  "soundza/soundza-mcp/main/LICENSE": {
+   "repo": "soundza/soundza-mcp",
+   "commit": "b0f8e23d29c4a0966dba49ecf242146b9d761256",
+   "path": "LICENSE"
+  },
+  "sstklen/ai-md/4a53d7274d31e6ff62e9ef85ca17de3f63f97113/LICENSE": {
+   "repo": "sstklen/ai-md",
+   "commit": "4a53d7274d31e6ff62e9ef85ca17de3f63f97113",
+   "path": "LICENSE"
+  },
+  "sstklen/yes.md/47521489a4fc0537b633339372dcd7514032acfb/LICENSE": {
+   "repo": "sstklen/yes.md",
+   "commit": "47521489a4fc0537b633339372dcd7514032acfb",
+   "path": "LICENSE"
+  },
+  "stareezy-1/frontend-architecture-skill/main/LICENSE": {
+   "repo": "stareezy-1/frontend-architecture-skill",
+   "commit": "d7f0c53dcd0c2c43f455bd5ce88aa6797c585fe0",
+   "path": "LICENSE"
+  },
+  "stas4000/tastegate/main/LICENSE": {
+   "repo": "stas4000/tastegate",
+   "commit": "1bee778fb4550a8fb76ed1941644c81781f6a1af",
+   "path": "LICENSE"
+  },
+  "stas4000/what-could-break/main/LICENSE": {
+   "repo": "stas4000/what-could-break",
+   "commit": "a0c429f9f476cd2e1ce135fa62fb418477b821f2",
+   "path": "LICENSE"
+  },
+  "stlin256/article-to-art/c18f172d385f5e38bc2b8c60ad8a432a3439fac9/LICENSE": {
+   "repo": "stlin256/article-to-art",
+   "commit": "c18f172d385f5e38bc2b8c60ad8a432a3439fac9",
+   "path": "LICENSE"
+  },
+  "suzhe-ai/suzhe-ui/3ec71dac38d7d35eb5563e7cb427f0baafe7d551/LICENSE": {
+   "repo": "suzhe-ai/suzhe-ui",
+   "commit": "3ec71dac38d7d35eb5563e7cb427f0baafe7d551",
+   "path": "LICENSE"
+  },
+  "sybil-solutions/local-studio/f65c8af78582f741b62546c93d7c66439f0cd5b1/.repos/effect-smol/LICENSE": {
+   "repo": "sybil-solutions/local-studio",
+   "commit": "f65c8af78582f741b62546c93d7c66439f0cd5b1",
+   "path": ".repos/effect-smol/LICENSE"
+  },
+  "takeaseatventure/devops-skills/main/LICENSE": {
+   "repo": "takeaseatventure/devops-skills",
+   "commit": "7b5f4eb40b008b030adde8afe4012141ac1f702c",
+   "path": "LICENSE"
+  },
+  "target1m/footval-mcp/e852de8dd9b714a8b159e8d349d8f397f8f35870/LICENSE": {
+   "repo": "target1m/footval-mcp",
+   "commit": "e852de8dd9b714a8b159e8d349d8f397f8f35870",
+   "path": "LICENSE"
+  },
+  "target1m/traderspy-mcp/069aae5a84640d671f92705a2e3bc0b62efca1e0/LICENSE": {
+   "repo": "target1m/traderspy-mcp",
+   "commit": "069aae5a84640d671f92705a2e3bc0b62efca1e0",
+   "path": "LICENSE"
+  },
+  "thecsdoctor/brendangregg-use-tsa-skill/main/LICENSE": {
+   "repo": "thecsdoctor/brendangregg-use-tsa-skill",
+   "commit": "b9f4dd6cebfd871551f10ab84b51b31ec459fe60",
+   "path": "LICENSE"
+  },
+  "timini/agentic-verification/v0.3.0/LICENSE": {
+   "repo": "timini/agentic-verification",
+   "commit": "b9bd95363b031e4220d7b9b04a249b7518be56ce",
+   "path": "LICENSE"
+  },
+  "tomelias10/mcp-drift-check/v0/LICENSE": {
+   "repo": "tomelias10/mcp-drift-check",
+   "commit": "ac23e491a117757082f708f0b95e23350c55db4d",
+   "path": "LICENSE"
+  },
+  "tomoyaf/tiktok-slideshow-skill/8de8991605b6d9e9102eca4a5b0be9a69d16206d/LICENSE": {
+   "repo": "tomoyaf/tiktok-slideshow-skill",
+   "commit": "8de8991605b6d9e9102eca4a5b0be9a69d16206d",
+   "path": "LICENSE"
+  },
+  "trailofbits/skills/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE": {
+   "repo": "trailofbits/skills",
+   "commit": "c6097699e4553f0dda4db615330f4a5097c4ff99",
+   "path": "LICENSE"
+  },
+  "tubeagentkit/youtube-transcript-skills/main/LICENSE": {
+   "repo": "tubeagentkit/youtube-transcript-skills",
+   "commit": "c56c0ebd0e6f8adf8ba140e1f876ad712cd5b6c6",
+   "path": "LICENSE"
+  },
+  "uizze/uizze/main/LICENSE": {
+   "repo": "uizze/uizze",
+   "commit": "9295123326b889c968b5bea4913b99aef78cdc19",
+   "path": "LICENSE"
+  },
+  "uxkin/agent/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows/LICENSE": {
+   "repo": "uxkin/agent",
+   "commit": "0c44dd6e44f565643fcf45339fce19d0696f9b8c",
+   "path": "plugins/mobile-app-design/skills/ios-flows/LICENSE"
+  },
+  "uxkin/agent/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review/LICENSE": {
+   "repo": "uxkin/agent",
+   "commit": "0c44dd6e44f565643fcf45339fce19d0696f9b8c",
+   "path": "plugins/mobile-app-design/skills/ios-review/LICENSE"
+  },
+  "uxkin/agent/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/LICENSE": {
+   "repo": "uxkin/agent",
+   "commit": "ee24e34dd0d2361417a48b96e4a0ad4e27d251ca",
+   "path": "LICENSE"
+  },
+  "uxkin/agent/main/LICENSE": {
+   "repo": "uxkin/agent",
+   "commit": "c9425694cbf77ca13c067ae100a34eeec5a2856e",
+   "path": "LICENSE"
+  },
+  "vercel-labs/agent-skills/42ecbef87d26daa782f5ee8c77b91e149228e9de/README.md": {
+   "repo": "vercel-labs/agent-skills",
+   "commit": "42ecbef87d26daa782f5ee8c77b91e149228e9de",
+   "path": "README.md"
+  },
+  "vercel-labs/agent-skills/4ec6f84b61cd3c931046c3e6e398f3ae7de372f7/README.md": {
+   "repo": "vercel-labs/agent-skills",
+   "commit": "4ec6f84b61cd3c931046c3e6e398f3ae7de372f7",
+   "path": "README.md"
+  },
+  "vibeforge1111/vibeship-spawner-skills/70b2e1062fc6a38fce854226c27097a87732cb5f/README.md": {
+   "repo": "vibeforge1111/vibeship-spawner-skills",
+   "commit": "70b2e1062fc6a38fce854226c27097a87732cb5f",
+   "path": "README.md"
+  },
+  "vincvan/defend-and-log/main/LICENSE": {
+   "repo": "vincvan/defend-and-log",
+   "commit": "50280343c686625ebf9f71b379f3ecce3ae0944c",
+   "path": "LICENSE"
+  },
+  "vipin-si/article-illustrations/main/LICENSE": {
+   "repo": "vipin-si/article-illustrations",
+   "commit": "59ce77604bebaffbb8b0b6e062af9a962ca00d3a",
+   "path": "LICENSE"
+  },
+  "vividanalyticsuk/tenderline-ai-integrations/86a6608e11fe465a9d21a0ff2dd25339db588bd4/LICENSE": {
+   "repo": "vividanalyticsuk/tenderline-ai-integrations",
+   "commit": "86a6608e11fe465a9d21a0ff2dd25339db588bd4",
+   "path": "LICENSE"
+  },
+  "vostride/agent-qa/main/LICENSE.md": {
+   "repo": "vostride/agent-qa",
+   "commit": "1f952cd29163bb287ed8bcf27275550896cc5146",
+   "path": "LICENSE.md"
+  },
+  "vshulcz/deja-vu/8fbf4e8d71826a28db52be416349c682298bc9cf/LICENSE": {
+   "repo": "vshulcz/deja-vu",
+   "commit": "8fbf4e8d71826a28db52be416349c682298bc9cf",
+   "path": "LICENSE"
+  },
+  "vshulcz/deja-vu/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/LICENSE": {
+   "repo": "vshulcz/deja-vu",
+   "commit": "cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0",
+   "path": "LICENSE"
+  },
+  "vudovn/ag-kit/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE": {
+   "repo": "vudovn/ag-kit",
+   "commit": "d64d2fcf56908aaf76ed86e124c7616397ea72f5",
+   "path": "LICENSE"
+  },
+  "vutantai95/vietqr-emv-python/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/LICENSE": {
+   "repo": "vutantai95/vietqr-emv-python",
+   "commit": "42bf9aa781af43c9db24f35e654fbc5de9ee06f7",
+   "path": "LICENSE"
+  },
+  "watchingyourback1/ai-video-pricing-index/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/LICENSE": {
+   "repo": "watchingyourback1/ai-video-pricing-index",
+   "commit": "e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5",
+   "path": "LICENSE"
+  },
+  "whatiskadudoing/fp-ts-skills/b1c9eb70fc48aec470a98b3436d5fda4b338df3c/README.md": {
+   "repo": "whatiskadudoing/fp-ts-skills",
+   "commit": "b1c9eb70fc48aec470a98b3436d5fda4b338df3c",
+   "path": "README.md"
+  },
+  "wilu222/unpolish-ai-writing/main/LICENSE": {
+   "repo": "wilu222/unpolish-ai-writing",
+   "commit": "de3d53f7282c267d415e6c61695c3cc7144397c3",
+   "path": "LICENSE"
+  },
+  "wrsmith108/linear-claude-skill/daedb565901f11e70ae5d07e6b59bac82c07f078/LICENSE": {
+   "repo": "wrsmith108/linear-claude-skill",
+   "commit": "daedb565901f11e70ae5d07e6b59bac82c07f078",
+   "path": "LICENSE"
+  },
+  "wu736139669/goal-instruction-writer/1e5d106a2092c1ab8ab4f2f5836cf85167d1b3e7/LICENSE": {
+   "repo": "wu736139669/goal-instruction-writer",
+   "commit": "1e5d106a2092c1ab8ab4f2f5836cf85167d1b3e7",
+   "path": "LICENSE"
+  },
+  "xiehuan123/dsh-deepread/main/LICENSE": {
+   "repo": "xiehuan123/dsh-deepread",
+   "commit": "9462f1e546b94a7f27e77abaf3d9ee3fedf7f746",
+   "path": "LICENSE"
+  },
+  "xwmxcz/papers-skill/main/LICENSE": {
+   "repo": "xwmxcz/papers-skill",
+   "commit": "a64c2eda2c9fc182c96e1409cde267b262dbebde",
+   "path": "LICENSE"
+  },
+  "yan0lovesha/hiring-intent-mcp/e81b043512714fe88d2c4570fbb9681931d51393/LICENSE": {
+   "repo": "yan0lovesha/hiring-intent-mcp",
+   "commit": "e81b043512714fe88d2c4570fbb9681931d51393",
+   "path": "LICENSE"
+  },
+  "yashh1323/atelier-ui/a58151b66421769e1d59f0df3ed04b8c596481f7/LICENSE": {
+   "repo": "yashh1323/atelier-ui",
+   "commit": "a58151b66421769e1d59f0df3ed04b8c596481f7",
+   "path": "LICENSE"
+  },
+  "yukinotech/humanize-chinese/efdefaa0ead85cfde3fe36450a06cbe995792bda/README.md": {
+   "repo": "yukinotech/humanize-chinese",
+   "commit": "efdefaa0ead85cfde3fe36450a06cbe995792bda",
+   "path": "README.md"
+  },
+  "yumaheymans/carejobs-mcp/main/LICENSE": {
+   "repo": "yumaheymans/carejobs-mcp",
+   "commit": "93f8540333965bd8056d7db4918fd510d6c212c5",
+   "path": "LICENSE"
+  },
+  "yylo-dev/yylo-skills/main/LICENSE": {
+   "repo": "yylo-dev/yylo-skills",
+   "commit": "1b93cf8b3d51d3b53bd3f6af41e0bae6bb314d55",
+   "path": "LICENSE"
+  },
+  "zarazhangrui/frontend-slides/84d16176ed4b14caf312eb504404032bc3286034/LICENSE": {
+   "repo": "zarazhangrui/frontend-slides",
+   "commit": "84d16176ed4b14caf312eb504404032bc3286034",
+   "path": "LICENSE"
+  },
+  "zenlee123/routerbase-agent-skills/main/LICENSE": {
+   "repo": "zenlee123/routerbase-agent-skills",
+   "commit": "2fc6a4f8644e1e5be1a905bb47c8d5fbc5324ace",
+   "path": "LICENSE"
+  },
+  "zhanghandong/makepad-skills/6e16c8d5beefcb410d57e83a799014beb2957977/README.md": {
+   "repo": "zhanghandong/makepad-skills",
+   "commit": "6e16c8d5beefcb410d57e83a799014beb2957977",
+   "path": "README.md"
+  },
+  "zhanghandong/makepad-skills/b648a3637a0b603a9c2375c773cc9a783e742782/README.md": {
+   "repo": "zhanghandong/makepad-skills",
+   "commit": "b648a3637a0b603a9c2375c773cc9a783e742782",
+   "path": "README.md"
+  },
+  "zhaoxuya520/reverse-skill/main/LICENSE": {
+   "repo": "zhaoxuya520/reverse-skill",
+   "commit": "b972ad0e90f26d8f044828f004da22a4a585da12",
+   "path": "LICENSE"
+  },
+  "zorizavod/agent-team-skills/804a5f56a07062083a7c5881da30100aee04ee06/LICENSE": {
+   "repo": "zorizavod/agent-team-skills",
+   "commit": "804a5f56a07062083a7c5881da30100aee04ee06",
+   "path": "LICENSE"
+  },
+  "zubair-trabzada/geo-seo-claude/main/LICENSE": {
+   "repo": "zubair-trabzada/geo-seo-claude",
+   "commit": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+   "path": "LICENSE"
+  }
+ },
+ "exclude": {
+  "sickn33/agentic-awesome-skills/bill-gates": "imitates a real person",
+  "sickn33/agentic-awesome-skills/elon-musk": "imitates a real person",
+  "sickn33/agentic-awesome-skills/geoffrey-hinton": "imitates a real person",
+  "sickn33/agentic-awesome-skills/ilya-sutskever": "imitates a real person",
+  "sickn33/agentic-awesome-skills/sam-altman": "imitates a real person",
+  "sickn33/agentic-awesome-skills/yann-lecun*": "imitates a real person",
+  "sickn33/agentic-awesome-skills/matematico-tao": "imitates a real person",
+  "sickn33/agentic-awesome-skills/harvey-specter": "imitates a real person",
+  "sickn33/agentic-awesome-skills/the-honoured-one": "imitates a real person",
+  "sickn33/agentic-awesome-skills/steve-jobs": "imitates a real person",
+  "sickn33/agentic-awesome-skills/warren-buffett": "imitates a real person",
+  "sickn33/agentic-awesome-skills/andrej-karpathy": "imitates a real person",
+  "sickn33/agentic-awesome-skills/hig-*": "copies platform documentation whose terms are not MIT",
+  "sickn33/agentic-awesome-skills/remotion-*": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/vercel-*": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/web-design-guidelines": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/better-auth*": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/clerk*": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/firecrawl*": "upstream repository has no license",
+  "sickn33/agentic-awesome-skills/traderspy-*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/perp-dex-costs": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/options-flow-analyzer": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/feraterra-arena-trading": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/alphasift": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/fxmacrodata": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/mt5-backtest-ecn-auditor": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/autorekt": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/helium-mcp": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/parlayapi-*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/cross-chain-*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/soroban-*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/solidity-security": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/x402-*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/us-watchlist-alerts": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/footval-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/mimikflow-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/socialmediascraper-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/peoplesearch-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/mcd-secret-menu-lab": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/jarbird-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/givagent": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/bulletmind": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/arcmira-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/cloro-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/piloterr-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/serply-search-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/tapline-search-api": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/searchapi-search-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/capturekit-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/not-human-search-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/keenable-search-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/veille-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/marches-du-maroc": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/people-data": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/pc-parts-sold-prices": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/quit-sponsor": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/youtube-sponsor-discovery": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/outreachgenie-*": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/ai-video-pricing": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/ai-dev-jobs-mcp": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/tivrin-job-search": "advert for one small paid service",
+  "sickn33/agentic-awesome-skills/routerbase-*": "advert for one small paid service",
+  "liarjsdev/liarjs-skills/*": "detection evasion",
+  "browser-act/skills/*": "detection evasion",
+  "agentix-cloud/skills/*": "only works with one hosted service",
+  "solana-foundation/*": "trading, betting or token promotion",
+  "binance/*": "trading, betting or token promotion",
+  "sickn33/agentic-awesome-skills/nerdzao-elite*": "not English",
+  "useosint/skills/*": "looks up private people",
+  "Yeachan-Heo/oh-my-claudecode/*-formal-verification-skill": "needs the statechart skill, which is too large"
+ }
+}

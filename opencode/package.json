@@ -1,0 +1,6 @@
+{
+  "name": "useit-opencode",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./server.js" }
+}

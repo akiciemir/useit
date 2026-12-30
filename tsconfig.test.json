@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "noEmit": true
+  },
+  "include": ["src", "tests"],
+  "exclude": []
+}
