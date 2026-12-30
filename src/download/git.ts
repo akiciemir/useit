@@ -18,9 +18,15 @@ const LIMITED = /returned error: (429|403)|rate limit|too many requests/i;
 /** Git ran and refused, without a more precise reason. */
 class GitFailed extends DownloadError {}
 
+/** A thread has a copy of the variables, in which "Path" and "PATH" are two names on Windows too. */
+function variable(name: string): string | undefined {
+  const key = WINDOWS ? Object.keys(process.env).find((each) => each.toUpperCase() === name.toUpperCase()) : name;
+  return key && process.env[key];
+}
+
 /** The full path of git: a bare name would also run a git.exe from the current folder on Windows. */
 export function findGit(): string {
-  for (const entry of (process.env.PATH ?? "").split(delimiter)) {
+  for (const entry of (variable("PATH") ?? "").split(delimiter)) {
     const folder = entry.replaceAll('"', "");
     if (!isAbsolute(folder)) continue;
     const path = join(folder, WINDOWS ? "git.exe" : "git");
@@ -53,7 +59,7 @@ const OPTIONS = [
 function kill(child: ChildProcess): void {
   // On Windows a killed git leaves its network helper running.
   if (WINDOWS && child.pid) {
-    const taskkill = join(process.env.SystemRoot ?? "C:\\Windows", "System32", "taskkill.exe");
+    const taskkill = join(variable("SystemRoot") ?? "C:\\Windows", "System32", "taskkill.exe");
     spawnSync(taskkill, ["/T", "/F", "/PID", String(child.pid)], { windowsHide: true, stdio: "ignore" });
   }
   child.kill();

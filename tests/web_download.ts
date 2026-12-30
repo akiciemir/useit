@@ -45,16 +45,23 @@ async function setup(t: Parameters<typeof fixture>[0]) {
   s.repo("o/r", { "fake-lint/SKILL.md": skill("fake-lint") });
 
   const offline = write(s.app.root, "offline.mjs", OFFLINE);
-  const child = spawn(process.execPath, ["--import", pathToFileURL(offline).href, write(s.app.root, "driver.mjs", DRIVER)], { windowsHide: true });
-  defer(t, () => void child.kill());
+  // Windows itself writes "Path", a shell can change that to "PATH".
+  const env = Object.fromEntries(Object.entries(process.env)
+    .map(([name, value]) => [process.platform === "win32" && /^path$/i.test(name) ? "Path" : name, value]));
+  const child = spawn(process.execPath, ["--import", pathToFileURL(offline).href, write(s.app.root, "driver.mjs", DRIVER)], { env, windowsHide: true });
+  // SIGTERM only stops the server: the driver still listens on stdin and would keep this process alive too.
+  defer(t, () => void child.kill("SIGKILL"));
   let output = "";
   child.stderr.setEncoding("utf8").on("data", (chunk: string) => (output += chunk));
   const ended = new Promise<number | null>((resolve) => child.on("close", resolve));
-  const url = await new Promise<string>((resolve) => child.stdout.setEncoding("utf8").on("data", (chunk: string) => {
-    output += chunk;
-    const found = /http:\/\/\S+/.exec(output);
-    if (found) resolve(found[0]);
-  }));
+  const url = await new Promise<string>((resolve, reject) => {
+    void ended.then(() => reject(new Error(`useit web ended: ${output}`)));
+    child.stdout.setEncoding("utf8").on("data", (chunk: string) => {
+      output += chunk;
+      const found = /http:\/\/\S+/.exec(output);
+      if (found) resolve(found[0]);
+    });
+  });
   const [base = "", token = ""] = url.split("/#token=");
   const call = async (path: string, method = "GET", body?: unknown) => {
     const answer = await fetch(base + path, {
@@ -114,7 +121,11 @@ test("web downloads in the background, one at a time across processes", async (t
       return false;
     }
   };
-  while (isFree()) await new Promise((resolve) => setTimeout(resolve, 20));
+  while (isFree()) {
+    const { json } = await s.call("/api/download");
+    assert.equal(json.state, "running", json.message);
+    await new Promise((resolve) => setTimeout(resolve, 20));
+  }
   assert.throws(() => lock(), /another useit download is running/);
   assert.equal((await s.call("/api/items")).status, 200);
 

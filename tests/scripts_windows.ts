@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { delimiter, dirname, join } from "node:path";
 import test from "node:test";
@@ -30,7 +30,8 @@ fs.writeFileSync(file, JSON.stringify(state));
 `;
 
 function sandbox(t: TestContext, shell: string) {
-  const root = mkdtempSync(join(tmpdir(), "useit ş İğ "));
+  // The last letter is in no code page of a Western or Turkish Windows. The scripts print long names, and TEMP can be a short one.
+  const root = realpathSync.native(mkdtempSync(join(tmpdir(), "useit ş İğ 日 ")));
   const key = `Software\\useit-test\\${process.pid}-${Math.random().toString(36).slice(2)}`;
   defer(t, () => rmSync(root, { recursive: true, force: true, maxRetries: 5 }));
   defer(t, () => void spawnSync("reg", ["delete", `HKCU\\${key}`, "/f"]));
@@ -107,7 +108,7 @@ for (const shell of shells) {
     }
     assert.deepEqual(s.userPath(), ["ExpandString", `${old};${bin}`]);
     const link = s.at("roaming", "Microsoft", "Windows", "Start Menu", "Programs", "useit web.lnk");
-    assert.ok(existsSync(link));
+    assert.ok(readFileSync(link).includes(Buffer.from(`"${join(bin, "useit.mjs")}" web`, "utf16le")));
     const ran = spawnSync("cmd", ["/d", "/c", join(bin, "useit.cmd"), "web", "x"], {
       cwd: s.trap(), env: { ...s.env, PATH: s.path.join(delimiter) }, encoding: "utf8",
     });

@@ -162,8 +162,10 @@ if ($main) {
             $path = Join-Path $env:APPDATA 'Microsoft\Windows\Start Menu\Programs\useit web.lnk'
             if (-not $PSCmdlet.ShouldProcess($path, 'Create the shortcut')) { return }
             New-Item -ItemType Directory -Force -Path (Split-Path $path) | Out-Null
-            $link = (New-Object -ComObject WScript.Shell).CreateShortcut($path)
-            $link.TargetPath = (Get-Command node -CommandType Application | Select-Object -First 1).Source
+            # Not WScript.Shell: it cannot save a path with letters outside the code page of the system. This one edits a file that exists.
+            [IO.File]::WriteAllBytes($path, [byte[]]@())
+            $link = (New-Object -ComObject Shell.Application).NameSpace((Split-Path $path)).ParseName((Split-Path $path -Leaf)).GetLink
+            $link.Path = (Get-Command node -CommandType Application | Select-Object -First 1).Source
             $link.Arguments = "`"$(Join-Path $bin 'useit.mjs')`" web"
             $link.WorkingDirectory = $env:USERPROFILE
             $link.Description = 'useit web page'
