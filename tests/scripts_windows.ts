@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { delimiter, dirname, join } from "node:path";
 import test from "node:test";
@@ -38,13 +38,14 @@ function sandbox(t: TestContext, shell: string) {
 
   const at = (...parts: string[]) => join(root, ...parts);
   const source = at("kaynak klasörü");
-  for (const name of [".claude-plugin", "install.ps1", "uninstall.ps1"]) {
-    cpSync(join(ROOT, name), join(source, name), { recursive: true });
-  }
   const write = (path: string, text: string) => {
     mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, text);
   };
+  // Not cpSync: in Node 22 on Windows it loses a folder whose path has letters outside ASCII.
+  for (const name of [".claude-plugin/marketplace.json", "install.ps1", "uninstall.ps1"]) {
+    write(join(source, name), readFileSync(join(ROOT, name), "utf8"));
+  }
   write(join(source, "dist", "main.js"), 'console.log("ran " + process.argv.slice(2).join(","));\n');
   write(at("fake", "claude.js"), FAKE_CLAUDE);
   write(at("fake", "claude.cmd"), `@"${process.execPath}" "%~dp0claude.js" %*\r\n`);
