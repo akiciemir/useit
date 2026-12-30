@@ -1,7 +1,9 @@
 name: test
 
-# By hand only: the test run does not exit on the CI machines yet.
 on:
+  push:
+    branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
